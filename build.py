@@ -216,6 +216,80 @@ def acrescentar_epg(blocos_finais):
         f.write(b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(tv, encoding="utf-8"))
 
 
+PAGES = "https://vedderpt.github.io/canais-tv"
+PASTA_FIXOS = "c"
+
+
+def ler_m3u8(url, ua):
+    req = urllib.request.Request(url, headers={"User-Agent": ua})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return r.geturl(), r.read(200000).decode("utf-8", "replace")
+
+
+def absolutos(texto, base):
+    from urllib.parse import urljoin
+    out = []
+    for linha in texto.splitlines():
+        if linha and not linha.startswith("#"):
+            linha = urljoin(base, linha.strip())
+        elif 'URI="' in linha:
+            linha = re.sub(r'URI="([^"]+)"', lambda m: f'URI="{urljoin(base, m.group(1))}"', linha)
+        out.append(linha)
+    return "\n".join(out) + "\n"
+
+
+def links_fixos(blocos_finais):
+    """Cada canal passa a apontar para um link fixo no GitHub Pages (c/<canal>.m3u8).
+
+    O conteúdo desse ficheiro é que muda quando a emissora muda de endereço, por isso a lista
+    que está na TV nunca precisa de ser recarregada para apanhar correções.
+    Se um canal não puder ser lido daqui (bloqueio geográfico) e ainda não tiver ficheiro,
+    fica com o endereço direto.
+    """
+    import os
+    os.makedirs(PASTA_FIXOS, exist_ok=True)
+    usados = set()
+    tarefas = []
+    for b in blocos_finais:
+        n = b[0].split(",", 1)[1]
+        slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()).strip("-") or "canal"
+        base_slug, i = slug, 2
+        while slug in usados:
+            slug = f"{base_slug}-{i}"
+            i += 1
+        usados.add(slug)
+        m = [l for l in b if l.startswith("#EXTVLCOPT:http-user-agent=")]
+        ua = m[0].split("=", 1)[1] if m else UA
+        tarefas.append((b, slug, b[-1], ua))
+
+    def tratar(t):
+        b, slug, url, ua = t
+        caminho = f"{PASTA_FIXOS}/{slug}.m3u8"
+        try:
+            final, texto = ler_m3u8(url, ua)
+            if not texto.lstrip().startswith("#EXTM3U"):
+                raise ValueError("não é HLS")
+            if "#EXT-X-STREAM-INF" in texto:
+                conteudo = absolutos(texto, final)
+            else:  # lista de segmentos ao vivo: aponta para ela
+                conteudo = f"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2500000\n{final}\n"
+            with open(caminho, "w", encoding="utf-8") as f:
+                f.write(conteudo)
+            return "novo"
+        except Exception:
+            return "antigo" if os.path.exists(caminho) else "direto"
+
+    with ThreadPoolExecutor(max_workers=32) as ex:
+        estados = list(ex.map(tratar, tarefas))
+    for (b, slug, url, ua), est in zip(tarefas, estados):
+        if est != "direto":
+            b[-1] = f"{PAGES}/{PASTA_FIXOS}/{slug}.m3u8"
+    print("links fixos:", {k: estados.count(k) for k in set(estados)})
+    with open("links-relatorio.txt", "w", encoding="utf-8") as f:
+        for (b, slug, url, ua), est in zip(tarefas, estados):
+            f.write(f"{est}\t{slug}\t{url}\n")
+
+
 def main():
     listas = {}
     for c in [p for p, _ in LUSOFONOS] + INTERNACIONAIS:
@@ -295,6 +369,7 @@ def main():
     blocos_finais = [b for _, b in saida]
     acrescentar_logotipos(blocos_finais)
     acrescentar_epg(blocos_finais)
+    links_fixos(blocos_finais)
     linhas = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
     for b in blocos_finais:
         linhas += b
