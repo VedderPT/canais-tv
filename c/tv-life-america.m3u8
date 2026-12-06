@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=2500000
+https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8

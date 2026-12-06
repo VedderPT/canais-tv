@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=2500000
+https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8

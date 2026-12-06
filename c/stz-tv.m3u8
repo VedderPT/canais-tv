@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=1160342,CODECS="avc1.640028,mp4a.40.2",RESOLUTION=1920x1080
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/chunklist.m3u8

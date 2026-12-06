@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=3476178,CODECS="avc1.77.40,mp4a.40.2",RESOLUTION=1280x720
+https://streamer1.streamhost.org/salive/GMI3anjoh/chunklist_w3015601.m3u8

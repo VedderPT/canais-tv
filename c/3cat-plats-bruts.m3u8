@@ -1,0 +1,13 @@
+#EXTM3U
+#EXT-X-VERSION:6
+#EXT-X-MEDIA:LANGUAGE="ca",AUTOSELECT=YES,CHANNELS="2",TYPE=AUDIO,URI="https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/audio_1.m3u8",GROUP-ID="audio",DEFAULT=YES,NAME="Català"
+#EXT-X-MEDIA:LANGUAGE="qad",AUTOSELECT=YES,CHANNELS="2",TYPE=AUDIO,CHARACTERISTICS="public.accessibility.describes-video",URI="https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/audio_2.m3u8",GROUP-ID="audio",DEFAULT=NO,NAME="Audiodescripció"
+#EXT-X-MEDIA:LANGUAGE="ca",AUTOSELECT=YES,CHARACTERISTICS="not-forced-subtitles",TYPE=SUBTITLES,URI="https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/sub_1.m3u8",GROUP-ID="subs",DEFAULT=NO,FORCED=NO,NAME="Català"
+#EXT-X-MEDIA:LANGUAGE="es",AUTOSELECT=YES,CHARACTERISTICS="not-forced-subtitles",TYPE=SUBTITLES,URI="https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/sub_2.m3u8",GROUP-ID="subs",DEFAULT=NO,FORCED=NO,NAME="Castellà"
+#EXT-X-MEDIA:LANGUAGE="en",AUTOSELECT=YES,CHARACTERISTICS="not-forced-subtitles",TYPE=SUBTITLES,URI="https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/sub_3.m3u8",GROUP-ID="subs",DEFAULT=NO,FORCED=NO,NAME="Anglès"
+#EXT-X-STREAM-INF:CLOSED-CAPTIONS=NONE,CODECS="avc1.4d4028,mp4a.40.2",AVERAGE-BANDWIDTH=4509638,RESOLUTION=1920x1080,VIDEO-RANGE=SDR,SUBTITLES="subs",FRAME-RATE=25.0,BANDWIDTH=6950078,AUDIO="audio",CLOSED-CAPTIONS=NONE
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/1.m3u8
+#EXT-X-STREAM-INF:CLOSED-CAPTIONS=NONE,CODECS="avc1.4d401f,mp4a.40.2",AVERAGE-BANDWIDTH=2439160,RESOLUTION=1280x720,VIDEO-RANGE=SDR,SUBTITLES="subs",FRAME-RATE=25.0,BANDWIDTH=3694419,AUDIO="audio",CLOSED-CAPTIONS=NONE
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/2.m3u8
+#EXT-X-STREAM-INF:CLOSED-CAPTIONS=NONE,CODECS="avc1.4d401f,mp4a.40.2",AVERAGE-BANDWIDTH=988331,RESOLUTION=640x360,VIDEO-RANGE=SDR,SUBTITLES="subs",FRAME-RATE=25.0,BANDWIDTH=1409592,AUDIO="audio",CLOSED-CAPTIONS=NONE
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/3.m3u8
