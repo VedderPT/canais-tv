@@ -128,7 +128,7 @@ def por_atributo(b, nome_attr, valor):
 def normal(t):
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     t = re.sub(r"\.(pt|br|ao|mz|cv)\b", "", t)
-    t = re.sub(r"\b(hd|fhd|sd|uhd|4k|portugal|tv)\b", "", t)
+    t = re.sub(r"\b(hd|fhd|sd|uhd|4k|tv)\b", "", t)
     return re.sub(r"[^a-z0-9]", "", t)
 
 
