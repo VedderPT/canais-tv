@@ -64,6 +64,22 @@ PAGOS = re.compile(
     r"GloboNews|Globoplay|Gloob|Comedy Central|TCM|HBO|Band ?Sports|SIC Mulher|SIC Radical|SIC TV|Premiere|Arte 1|"
     r"Rede Globo|TV Globo|ge Fast|Cartoon|Discovery|Fox|Warner|TNT|Universal TV|Canal Brasil|Megapix|Viva|AMC|Viasat|"
     r"Hollywood|Benfica TV|Sporting TV|Porto Canal\+|Eleven|DAZN|Canal\+)", re.I)
+RELIGIOSOS = re.compile(
+    r"man[aá]\b|kuriakos|can[cç][aã]o nova|igreja|church|gospel|evangel|aparecida|pai eterno|rede vida|novo tempo|"
+    r"nuevo tiempo|boas novas|universal|impd|rit tv|gide[oõ]es|terceiro anjo|padre|santa cec[ií]lia|plenitude|"
+    r"despertar|fonte tv|maanaim|s[eé]culo 21|rede fam[ií]lia|alian[cç]a|bem mais|famatv|npc r[aá]dio|ad?b tv|"
+    r"logos|cristo|jesus|b[ií]blia|f[eé] |catolic|cat[oó]lic|adventist|batista", re.I)
+
+# Rádios portuguesas (endereços vindos do radio-browser.info, atualizados a cada execução)
+RADIOS = ["Antena 1", "Antena 2", "Antena 3", "RDP África", "Rádio Comercial", "RFM", "Renascença", "M80",
+          "Cidade FM", "Smooth FM", "TSF", "Observador", "Mega Hits", "Rádio Amália", "Vodafone FM", "Kiss FM",
+          "Rádio Clube", "Rádio Nova"]
+
+# Numeração (canal do comando) por grupo
+NUMERACAO = {"Portugal": 1, "Portugal - Outros": 30, "Rádios": 60, "Angola": 100, "Moçambique": 110,
+             "Cabo Verde": 120, "Brasil": 200, "Filmes": 500, "Séries": 560, "Desporto": 600,
+             "Documentários": 700, "Infantil": 800, "Comédia": 900}
+
 HOSTS_SUSPEITOS = re.compile(r"dyndns|ddns|no-ip|rundle\.tv|:\d{4}/(hls|live)/", re.I)
 
 
@@ -216,6 +232,41 @@ def acrescentar_epg(blocos_finais):
         f.write(b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(tv, encoding="utf-8"))
 
 
+def blocos_radios():
+    import json
+    try:
+        url = ("https://de1.api.radio-browser.info/json/stations/search?countrycode=PT&hidebroken=true"
+               "&order=clickcount&reverse=true&limit=400")
+        estacoes = json.loads(get(url))
+    except Exception as e:
+        print(f"aviso: rádios indisponíveis: {e}")
+        return []
+    out = []
+    for alvo in RADIOS:
+        k = normal(alvo)
+        opcoes = [e for e in estacoes if normal(e.get("name", "")).startswith(k) and e.get("url_resolved")]
+        # preferir nome exato e mais ouvido
+        opcoes.sort(key=lambda e: (normal(e["name"]) != k, -int(e.get("clickcount") or 0)))
+        if not opcoes:
+            print(f"aviso: rádio {alvo} não encontrada")
+            continue
+        e = opcoes[0]
+        logo = f' tvg-logo="{e["favicon"]}"' if e.get("favicon") else ""
+        out.append([f'#EXTINF:-1 radio="true"{logo} group-title="Rádios",{alvo}', e["url_resolved"]])
+    print(f"rádios: {len(out)}")
+    return out
+
+
+def numerar(blocos_finais):
+    contadores = {}
+    for b in blocos_finais:
+        g = re.search(r'group-title="([^"]*)"', b[0]).group(1)
+        chave = "Portugal" if g.startswith("Portugal - ") and g != "Portugal - Outros" else g
+        n = contadores.get(chave, NUMERACAO.get(chave, 950))
+        contadores[chave] = n + 1
+        por_atributo(b, "tvg-chno", str(n))
+
+
 PAGES = "https://vedderpt.github.io/canais-tv"
 PASTA_FIXOS = "c"
 
@@ -341,6 +392,17 @@ def main():
                 continue
             candidatos.append((grupos[0], n, b))
 
+    def religioso(n, b):
+        m = re.search(r'tvg-id="([^"@]*)', b[0])
+        info = cats.get(m.group(1) if m else "")
+        if info and "religious" in info["categories"].split(";"):
+            return True
+        return bool(RELIGIOSOS.search(n))
+
+    antes = len(candidatos)
+    candidatos = [t for t in candidatos if not religioso(t[1], t[2])]
+    print(f"canais religiosos retirados: {antes - len(candidatos)}")
+
     unicos = []
     for g, n, b in candidatos:
         if n.lower() in vistos:
@@ -370,6 +432,11 @@ def main():
     acrescentar_logotipos(blocos_finais)
     acrescentar_epg(blocos_finais)
     links_fixos(blocos_finais)
+    radios = blocos_radios()
+    # rádios a seguir aos canais portugueses
+    pos = max((i for i, b in enumerate(blocos_finais) if 'group-title="Portugal' in b[0]), default=-1) + 1
+    blocos_finais[pos:pos] = radios
+    numerar(blocos_finais)
     linhas = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
     for b in blocos_finais:
         linhas += b
