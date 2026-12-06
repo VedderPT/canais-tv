@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=762517,CODECS="avc1.42c01f,mp4a.40.2",RESOLUTION=854x480
-http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/chunklist_w1010029450.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=794821,CODECS="avc1.42c01f,mp4a.40.2",RESOLUTION=854x480
+http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/chunklist_w1271086695.m3u8

@@ -1,8 +1,8 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=3048000,RESOLUTION=1920x1080
-https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/chunklist_w903917436_b3048000_sleng.m3u8
+https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/chunklist_w703695771_b3048000_sleng.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=1548000,RESOLUTION=1280x720
-https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/chunklist_w903917436_b1548000_sleng.m3u8
+https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/chunklist_w703695771_b1548000_sleng.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=413000,RESOLUTION=640x360
-https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/chunklist_w903917436_b413000_sleng.m3u8
+https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/chunklist_w703695771_b413000_sleng.m3u8

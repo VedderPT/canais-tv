@@ -31,6 +31,7 @@ Way TV
 KK TV Angola
 Muzangala TV
 EcoTV
+Reino Infantil
 Televisao Academica
 TV Maná Moçambique
 TV Cidade
@@ -145,6 +146,7 @@ TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
+TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews

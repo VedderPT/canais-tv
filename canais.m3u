@@ -4,11 +4,11 @@
 https://vedderpt.github.io/canais-tv/c/rtp-1.m3u8
 #EXTINF:-1 tvg-id="RTP.2.HD.pt" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp2_2026.png" group-title="Portugal - Generalistas",RTP 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
-https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
+https://vedderpt.github.io/canais-tv/c/rtp-2.m3u8
 #EXTINF:-1 tvg-id="SIC.HD.pt" tvg-logo="https://i.imgur.com/SPMqiDG.png" group-title="Portugal - Generalistas",SIC
 #EXTVLCOPT:http-referrer=https://sic.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
-https://sic.live.impresa.pt/sic.m3u8
+https://vedderpt.github.io/canais-tv/c/sic.m3u8
 #EXTINF:-1 tvg-id="TVI.HD.pt" tvg-logo="https://i.imgur.com/H8Tgl7m.png" group-title="Portugal - Generalistas",TVI
 https://vedderpt.github.io/canais-tv/c/tvi.m3u8
 #EXTINF:-1 tvg-id="RTP.Notícias.HD.pt" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" group-title="Portugal - Informação",RTP Noticias
@@ -17,7 +17,7 @@ https://vedderpt.github.io/canais-tv/c/rtp-noticias.m3u8
 #EXTINF:-1 tvg-id="SIC.Notícias.HD.pt" tvg-logo="https://i.imgur.com/Gi6Q26M.png" group-title="Portugal - Informação",SIC Notícias
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
-https://sicnot.live.impresa.pt/sicnot.m3u8
+https://vedderpt.github.io/canais-tv/c/sic-noticias.m3u8
 #EXTINF:-1 tvg-id="CNN.Portugal.HD.pt" tvg-logo="https://i.imgur.com/bc6tYVZ.png" group-title="Portugal - Informação",CNN Portugal
 https://vedderpt.github.io/canais-tv/c/cnn-portugal.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt" tvg-logo="https://i.imgur.com/y00t9hr.png" group-title="Portugal - Informação",ARTV Canal Parlamento
@@ -28,7 +28,7 @@ https://vedderpt.github.io/canais-tv/c/tvi-ficcao.m3u8
 https://vedderpt.github.io/canais-tv/c/tvi-reality.m3u8
 #EXTINF:-1 tvg-id="RTP.Memória.pt" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmemoria_2026.png" group-title="Portugal - Entretenimento",RTP Memória
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
-https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
+https://vedderpt.github.io/canais-tv/c/rtp-memoria.m3u8
 #EXTINF:-1 tvg-id="RTP.Açores.pt" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" group-title="Portugal - Regionais",RTP Açores
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://vedderpt.github.io/canais-tv/c/rtp-acores.m3u8
@@ -89,6 +89,8 @@ https://vedderpt.github.io/canais-tv/c/muzangala-tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1V6VENw.png" tvg-id="EcoTV.mz@SD" group-title="Moçambique",EcoTV
 #EXTVLCOPT:http-referrer=https://site.ecotv.co.mz/ecotv-mocambique-online
 https://vedderpt.github.io/canais-tv/c/ecotv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oAygpDw.png" tvg-id="ReinoInfantil.mz@SD" group-title="Moçambique",Reino Infantil
+https://vedderpt.github.io/canais-tv/c/reino-infantil.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YmxGoPW.png" tvg-id="TelevisaoAcademica.mz@SD" group-title="Moçambique",Televisao Academica
 https://vedderpt.github.io/canais-tv/c/televisao-academica.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/R5YrV5s.png" tvg-id="TVManaMocambique.mz@SD" group-title="Moçambique",TV Maná Moçambique
@@ -109,7 +111,7 @@ https://vedderpt.github.io/canais-tv/c/aratu-on.m3u8
 #EXTVLCOPT:http-referrer=https://bemmaistv.com.br/
 https://vedderpt.github.io/canais-tv/c/bem-mais-tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7igGMwH.png" tvg-id="Canal25Jundiai.br@SD" group-title="Brasil",Canal 25 Jundiaí
-https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
+https://vedderpt.github.io/canais-tv/c/canal-25-jundiai.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/co7TCWC.png" tvg-id="Canal38.br@SD" group-title="Brasil",Canal 38
 https://vedderpt.github.io/canais-tv/c/canal-38.m3u8
 #EXTINF:-1 tvg-id="Canal.do.Boi.br" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Brasil",Canal do Boi
@@ -343,6 +345,8 @@ https://vedderpt.github.io/canais-tv/c/tvcom-df.m3u8
 https://vedderpt.github.io/canais-tv/c/tvcom-maceio.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png" tvg-id="TVEBahia.br@SD" group-title="Brasil",TVE RS
 https://vedderpt.github.io/canais-tv/c/tve-rs.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XeqcwKe.png" tvg-id="TVitape.br@SD" group-title="Brasil",TVitapé
+https://vedderpt.github.io/canais-tv/c/tvitape.m3u8
 #EXTINF:-1 tvg-logo="https://latinasat.com.br/logo.png" tvg-id="TVLatinaSat.br@HD" group-title="Brasil",TVLatinaSat
 https://vedderpt.github.io/canais-tv/c/tvlatinasat.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zoHBxn1.png" tvg-id="TVNBN.br@SD" group-title="Brasil",TVNBN

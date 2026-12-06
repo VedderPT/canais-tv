@@ -2,16 +2,16 @@
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-MEDIA:AUTOSELECT=YES,INSTREAM-ID="CC1",TYPE=CLOSED-CAPTIONS,GROUP-ID="cc",DEFAULT=NO,NAME="Closed Captions"
-#EXT-X-MEDIA:AUTOSELECT=YES,TYPE=SUBTITLES,URI="https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/6dca825f-2bbb-4f14-ae6a-504e08b1d770/6.m3u8",GROUP-ID="subtitles",DEFAULT=NO,NAME="Subtitles"
+#EXT-X-MEDIA:AUTOSELECT=YES,TYPE=SUBTITLES,URI="https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/405e115e-5910-424d-8fd5-031f2aa495f4/6.m3u8",GROUP-ID="subtitles",DEFAULT=NO,NAME="Subtitles"
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=768x432,SUBTITLES="subtitles",BANDWIDTH=1200000,CLOSED-CAPTIONS="cc"
-https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/6dca825f-2bbb-4f14-ae6a-504e08b1d770/0.m3u8
+https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/405e115e-5910-424d-8fd5-031f2aa495f4/0.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=256x144,SUBTITLES="subtitles",BANDWIDTH=230000,CLOSED-CAPTIONS="cc"
-https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/6dca825f-2bbb-4f14-ae6a-504e08b1d770/1.m3u8
+https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/405e115e-5910-424d-8fd5-031f2aa495f4/1.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=640x360,SUBTITLES="subtitles",BANDWIDTH=440000,CLOSED-CAPTIONS="cc"
-https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/6dca825f-2bbb-4f14-ae6a-504e08b1d770/2.m3u8
+https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/405e115e-5910-424d-8fd5-031f2aa495f4/2.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=640x360,SUBTITLES="subtitles",BANDWIDTH=700000,CLOSED-CAPTIONS="cc"
-https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/6dca825f-2bbb-4f14-ae6a-504e08b1d770/3.m3u8
+https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/405e115e-5910-424d-8fd5-031f2aa495f4/3.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=1280x720,SUBTITLES="subtitles",BANDWIDTH=2500000,CLOSED-CAPTIONS="cc"
-https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/6dca825f-2bbb-4f14-ae6a-504e08b1d770/4.m3u8
+https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/405e115e-5910-424d-8fd5-031f2aa495f4/4.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",RESOLUTION=1280x720,SUBTITLES="subtitles",BANDWIDTH=5000000,CLOSED-CAPTIONS="cc"
-https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/6dca825f-2bbb-4f14-ae6a-504e08b1d770/5.m3u8
+https://d2tv4k5moji5m7.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/405e115e-5910-424d-8fd5-031f2aa495f4/5.m3u8
