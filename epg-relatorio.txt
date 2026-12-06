@@ -79,7 +79,6 @@ TV A Folha
 TV Aldeia
 TV Alternativa
 TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -168,6 +167,7 @@ TVS Classic Sports
 TVS Sports
 TVS Sports Bureau
 TVS Turbo
+TVS Women Sports
 XFC TV
 Adventure Earth
 Autentic History
