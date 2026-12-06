@@ -235,7 +235,8 @@ def main():
         if not opcoes:
             print(f"aviso: {alvo} não encontrado nas fontes")
             continue
-        extra = [[opcoes[0][0], u] for u in CORRECOES.get(alvo, [])]
+        # mantém as linhas de opções (user-agent, referrer) do canal original
+        extra = [opcoes[0][:-1] + [u] for u in CORRECOES.get(alvo, [])]
         opcoes = extra + opcoes
         if TESTAR:
             bons = [b for b in opcoes if funciona(b[-1])]
