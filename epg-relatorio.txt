@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 52
+Canais com guia: 51
 
 Sem guia:
 TVI Ficção
@@ -111,6 +111,7 @@ TV Aldeia
 TV Aliança Catarinense
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -144,6 +145,7 @@ TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
+TVCOM Maceió
 TVE RS
 TVitapé
 TVLatinaSat
