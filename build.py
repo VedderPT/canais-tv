@@ -8,6 +8,7 @@ import csv
 import io
 import re
 import sys
+import unicodedata
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
@@ -27,6 +28,19 @@ PORTUGAL = [
     ("RTP Açores", "Regionais"), ("RTP Madeira", "Regionais"), ("Porto Canal", "Regionais"),
     ("RTP África", "Internacionais"), ("RTP Mundo", "Internacionais"),
 ]
+
+# Endereços corrigidos à mão, experimentados antes dos das fontes.
+CORRECOES = {
+    "RTP 2": ["https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8"],
+}
+
+# Guia de programação (EPG): fontes públicas em formato XMLTV.
+EPG_FONTES = [
+    "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
+    "https://www.open-epg.com/files/portugal1.xml.gz",
+]
+EPG_URL = "https://vedderpt.github.io/canais-tv/epg.xml.gz"
 
 LUSOFONOS = [("pt", "Portugal - Outros"), ("ao", "Angola"), ("mz", "Moçambique"), ("cv", "Cabo Verde"), ("br", "Brasil")]
 INTERNACIONAIS = ["es", "us", "uk", "fr", "it", "de"]
@@ -93,6 +107,109 @@ def funciona(url):
         return False
 
 
+def tvg_id(b):
+    m = re.search(r'tvg-id="([^"]*)"', b[0])
+    return m.group(1) if m else ""
+
+
+def por_atributo(b, nome_attr, valor):
+    cab, n = b[0].split(",", 1)
+    cab = re.sub(rf' ?{nome_attr}="[^"]*"', "", cab)
+    cab = cab.replace("#EXTINF:-1", f'#EXTINF:-1 {nome_attr}="{valor}"', 1)
+    b[0] = f"{cab},{n}"
+
+
+def normal(t):
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"\.(pt|br|ao|mz|cv)\b", "", t)
+    t = re.sub(r"\b(hd|fhd|sd|uhd|4k|portugal|tv)\b", "", t)
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
+def acrescentar_logotipos(blocos_finais):
+    """Logótipos da base de dados do iptv-org (pelo tvg-id do canal)."""
+    try:
+        logos = {}
+        for r in csv.DictReader(io.StringIO(get(f"{RAW}/database/master/data/logos.csv"))):
+            if r.get("in_use", "TRUE") != "TRUE" or r["format"] not in ("PNG", "JPEG", "SVG", "WebP"):
+                continue
+            atual = logos.get(r["channel"])
+            # prefere logótipos sem feed específico e com fundo (PNG) mais largos
+            chave = (r["feed"] == "", r["format"] == "PNG", int(r["width"] or 0))
+            if not atual or chave > atual[0]:
+                logos[r["channel"]] = (chave, r["url"])
+    except Exception as e:
+        print(f"aviso: logótipos indisponíveis: {e}")
+        return
+    n = 0
+    for b in blocos_finais:
+        canal = tvg_id(b).split("@")[0]
+        if canal in logos:
+            por_atributo(b, "tvg-logo", logos[canal][1])
+            n += 1
+    print(f"logótipos: {n} de {len(blocos_finais)}")
+
+
+def acrescentar_epg(blocos_finais):
+    """Junta guias públicos, liga-os aos canais pelo nome e grava um epg.xml.gz só com os nossos canais."""
+    import gzip
+    import xml.etree.ElementTree as ET
+
+    canais_epg = {}   # nome normalizado -> (id, elemento <channel>)
+    programas = {}    # id -> [elementos <programme>]
+    fontes_ok = []
+    for url in EPG_FONTES:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            dados = urllib.request.urlopen(req, timeout=180).read()
+            if dados[:2] == b"\x1f\x8b":
+                dados = gzip.decompress(dados)
+            raiz = ET.fromstring(dados)
+        except Exception as e:
+            print(f"aviso: EPG {url} indisponível: {e}")
+            continue
+        fontes_ok.append(url)
+        for c in raiz.findall("channel"):
+            cid = c.get("id")
+            nomes = [d.text or "" for d in c.findall("display-name")] + [cid.rsplit(".", 1)[0] if cid else ""]
+            for nm in nomes:
+                k = normal(nm)
+                if k and k not in canais_epg:
+                    canais_epg[k] = (cid, c)
+        for p in raiz.findall("programme"):
+            programas.setdefault(p.get("channel"), []).append(p)
+
+    ligados, sem_guia = {}, []
+    for b in blocos_finais:
+        n = b[0].split(",", 1)[1]
+        k = normal(n)
+        alvo = canais_epg.get(k) or canais_epg.get(normal(tvg_id(b).split("@")[0]))
+        if alvo and programas.get(alvo[0]):
+            por_atributo(b, "tvg-id", alvo[0])
+            ligados[alvo[0]] = alvo[1]
+            if "tvg-logo" not in b[0]:
+                ic = alvo[1].find("icon")
+                if ic is not None and ic.get("src"):
+                    por_atributo(b, "tvg-logo", ic.get("src"))
+        else:
+            sem_guia.append(n)
+
+    with open("epg-relatorio.txt", "w", encoding="utf-8") as f:
+        f.write("Fontes lidas:\n" + "\n".join(fontes_ok or ["(nenhuma)"]) + "\n\n")
+        f.write(f"Canais com guia: {len(ligados)}\n\nSem guia:\n" + "\n".join(sem_guia) + "\n")
+    print(f"EPG: {len(ligados)} canais com guia, fontes lidas: {len(fontes_ok)}")
+    if not ligados:
+        return
+    tv = ET.Element("tv", {"generator-info-name": "canais-tv"})
+    for cid, el in ligados.items():
+        tv.append(el)
+    for cid in ligados:
+        for p in programas[cid]:
+            tv.append(p)
+    with gzip.open("epg.xml.gz", "wb") as f:
+        f.write(b'<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(tv, encoding="utf-8"))
+
+
 def main():
     listas = {}
     for c in [p for p, _ in LUSOFONOS] + INTERNACIONAIS:
@@ -112,6 +229,8 @@ def main():
         if not opcoes:
             print(f"aviso: {alvo} não encontrado nas fontes")
             continue
+        extra = [[opcoes[0][0], u] for u in CORRECOES.get(alvo, [])]
+        opcoes = extra + opcoes
         if TESTAR:
             bons = [b for b in opcoes if funciona(b[-1])]
             opcoes = bons or opcoes  # se nenhum responder daqui (bloqueio geográfico), mantém mesmo assim
@@ -166,8 +285,11 @@ def main():
     if total < MINIMO:
         print("Poucos canais: as fontes devem ter falhado. A lista anterior fica como está.")
         sys.exit(0)
-    linhas = ["#EXTM3U"]
-    for _, b in saida:
+    blocos_finais = [b for _, b in saida]
+    acrescentar_logotipos(blocos_finais)
+    acrescentar_epg(blocos_finais)
+    linhas = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
+    for b in blocos_finais:
         linhas += b
     with open("canais.m3u", "w", encoding="utf-8") as f:
         f.write("\n".join(linhas) + "\n")
