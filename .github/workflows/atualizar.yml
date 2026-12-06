@@ -1,0 +1,28 @@
+name: Atualizar lista de canais
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # todos os dias por volta das 04:17 (hora de Portugal no inverno)
+  workflow_dispatch:        # permite correr à mão no separador Actions
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar lista
+        run: python build.py
+      - name: Guardar se mudou
+        run: |
+          git config user.name "atualizador-canais"
+          git config user.email "actions@users.noreply.github.com"
+          git add canais.m3u
+          git diff --cached --quiet || git commit -m "Lista atualizada $(date -u +%Y-%m-%d)"
+          git push
