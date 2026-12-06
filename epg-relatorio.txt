@@ -1,0 +1,259 @@
+Fontes lidas:
+https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz
+
+Canais com guia: 20
+
+Sem guia:
+TVI Ficção
+RTP Mundo
+ADB TV
+Kuriakos Music
+Maná Church Online
+Maná Cirkev Online
+Maná Iglesia Online
+Maná Igreja Online
+Maná Tserkov' Onlayn
+Maná Église Online
+ON FM
+RFPtv
+Rádio Sines
+TV Maná 1
+TV Maná 2
+TV Maná Brasil
+TV Maná English
+TV Maná Español
+TV Maná Russkiy
+Way TV
+KK TV Angola
+Muzangala TV
+EcoTV
+Reino Infantil
+Televisao Academica
+TV Maná Moçambique
+TV Cidade
++MaisUm
+Adesso TV
+Amazon Sat
+Araruna TV
+Aratu On
+Bem Mais TV
+Canal 25 Jundiaí
+Canal 38
+Canal do Boi
+Canal Educação
+Canal FDR
+Canal Futura
+Canal Metropolitano de Noticias
+Canal Sete
+Canal UOL
+Catve FM
+Catve Master TV
+Catve2
+Chroma TV
+CINDIE TV
+Cinturao Verde
+Classique TV
+CNN Brasil
+COM Brasil
+Conecta Mais TV
+ConecTV Brasil
+Conexão TV
+Cultura Fast
+Demais TV
+Despertar TV
+DumDum
+ElyTV
+EUTV
+Fala Litoral
+Fonte TV
+Gospel Cartoon
+Gospel Movie TV
+IMPD TV Worldwide
+ISTV
+J3NEWS TV
+Kuriakos Cine
+Kuriakos Kids
+L!ke
+Lamore Rock Show WebTV
+Loading
+MBC Brasil TV
+Nova Era TV
+Novo Tempo
+NTV
+O Dia TV
+Petlovers TV
+Plena TV
+Plenitude TV
+RBATV
+RecordTV Interior SP
+Rede Familia
+Rede Gospel
+Rede Impacto Gospel TV
+Rede Meio Norte
+Rede Minas
+Rede NGT
+Rede Seculo 21
+Rede SPTV
+Rede TV!
+Rede Vida
+RedeTV! Parana
+SBT Interior
+SBT Nacional
+SBT News
+SBT Nova Mutum
+Slime
+SOU TV
+STZ TV
+Times Brasil
+TV A Critica
+TV Aldeia
+TV Aliança Catarinense
+TV Alternativa
+TV Brusque
+TV Caravelas
+TV Cidade Verde Cuiaba
+TV Clube
+TV Curuça
+TV Câmara
+TV Difusao
+TV Evangelizar
+TV Gazeta
+TV Guarapari
+TV Guará
+TV Justica
+TV Life America
+TV Litoral RN
+TV Mais Maricá
+TV Marajoara
+TV Mega Brejo
+TV Metropole
+TV Padre Cicero
+TV Pai Eterno
+TV Paraná Turismo
+TV Passo Fundo
+TV Petropolis
+TV Senado
+TV Series 1 As Panteras
+TV Show Fortaleza
+TV Sim São Mateus
+TV São Raimundo
+TV Terceiro Anjo
+TV UFOP
+TV Universal
+TV Vila Real
+TV Viçosa
+TV Zoom
+TV+Pet
+TVCOM DF
+TVCOM Maceió
+TVE RS
+TVitapé
+TVLatinaSat
+TVNBN
+TVídeoNews
+UMA TV
+UNISUL TV
+VEJA+ TV
+WooHoo
+3Cat Plats bruts
+Classic Cinema
+FilmRise Classic TV
+FrightFlix
+GREAT! movies
+GREAT! romance
+Hallmark Movies & More
+Scares by Shudder
+Sony One Favoris
+Sony One Hits Action
+Sony One Hits Comedie
+The Loop
+TVS Cipher Network
+TVS Classic Movies
+TVS Drive In Movie
+TVS Film Noir Network
+TVS Hollywood History
+TVS Mainstreet
+TVS Nostalgia
+TVS Nostalgia Movies
+TVS Pet Parade Network
+TVS Quiz Show Network
+TVS Talk Network
+TVS Tally Ho
+TVS Tavern
+TVS Western Movie
+Watch it Scream!
+WFXT-DT2
+Wu Tang Collection
+Sony One Blacklist
+TVE Star
+TVE Star HD
+American Ninja Warrior
+beIN SPORTS XTRA
+Esport3
+Eurovision Sport
+FIFA+
+FIFA+ French
+FIFA+ German
+FIFA+ Hispanic America
+FIFA+ Italy
+FIFA+ Portuguese
+FIFA+ Spain
+FIFA+ United States
+FIFA+ Women
+Horse & Country TV
+Inter TV
+L'Equipe
+NBC Sports NOW
+Racer Network
+Racer Select
+Rally TV
+Real Madrid TV
+Slopes TV
+Sportitalia Solocalcio
+Sports First TV
+talkSPORT
+Tennis Channel
+TVS Bowling Network
+TVS Boxing
+TVS Classic Sports
+TVS Sports
+TVS Sports Bureau
+TVS Turbo
+TVS Women Sports
+Willow Sports
+XFC TV
+Adventure Earth
+Autentic History
+Bloomberg Originals
+Court TV
+Curiosity NOW EN
+Dateline 24/7
+Documentary+
+Fun Roads
+Italiana
+NatureTime
+Pocono Television Network
+Terra Mater WILD
+TVS Travel Network
+ADN TV+
+Boing HD
+Camp Spoopy
+Gong
+Kartoon Channel!
+KiKA
+MeTV Toons
+SKWAD
+Smurf TV
+Sonic TV
+Tiny Pop
+Toon Goggles
+ToonGoggles
+TVS Hi Tops
+TVS Pinball Network
+Watch it KID!
+Yu-Gi-Oh!
+Camera Smile
+Mr Bean Live Action
+SNL Vault
+TVS Comedy Network
