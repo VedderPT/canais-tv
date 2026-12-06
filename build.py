@@ -70,10 +70,23 @@ RELIGIOSOS = re.compile(
     r"despertar|fonte tv|maanaim|s[eé]culo 21|rede fam[ií]lia|alian[cç]a|bem mais|famatv|npc r[aá]dio|ad?b tv|"
     r"logos|cristo|jesus|b[ií]blia|f[eé] |catolic|cat[oó]lic|adventist|batista", re.I)
 
-# Rádios portuguesas (endereços vindos do radio-browser.info, atualizados a cada execução)
-RADIOS = ["Antena 1", "Antena 2", "Antena 3", "RDP África", "Rádio Comercial", "RFM", "Renascença", "M80",
-          "Cidade FM", "Smooth FM", "TSF", "Observador", "Mega Hits", "Rádio Amália", "Vodafone FM", "Kiss FM",
-          "Rádio Clube", "Rádio Nova"]
+# Rádios portuguesas: endereços oficiais (testados). O radio-browser.info só dá os logótipos.
+RADIOS = [
+    ("Antena 1", "https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8"),
+    ("Antena 2", "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8"),
+    ("Antena 3", "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8"),
+    ("RDP África", "https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8"),
+    ("Rádio Comercial", "https://stream-icy.bauermedia.pt/comercial.aac"),
+    ("RFM", "https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC.aac"),
+    ("Renascença", "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC_SC"),
+    ("M80", "https://stream-icy.bauermedia.pt/m80nacional.aac"),
+    ("Cidade FM", "https://stream-icy.bauermedia.pt/cidade.mp3"),
+    ("Smooth FM", "https://stream-icy.bauermedia.pt/smooth.aac"),
+    ("Mega Hits", "https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITSAAC.aac"),
+    ("TSF", "https://tsfdirecto.tsf.pt/tsfdirecto.mp3"),
+    ("Observador", "https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac"),
+    ("Rádio Amália", "https://audio.serv.pt/8020/stream.mp3"),
+]
 
 # Numeração (canal do comando) por grupo
 NUMERACAO = {"Portugal": 1, "Portugal - Outros": 30, "Rádios": 60, "Angola": 100, "Moçambique": 110,
@@ -234,25 +247,22 @@ def acrescentar_epg(blocos_finais):
 
 def blocos_radios():
     import json
+    logos = {}
     try:
         url = ("https://de1.api.radio-browser.info/json/stations/search?countrycode=PT&hidebroken=true"
                "&order=clickcount&reverse=true&limit=400")
-        estacoes = json.loads(get(url))
+        for e in json.loads(get(url)):
+            k = normal(e.get("name", ""))
+            if e.get("favicon") and k not in logos:
+                logos[k] = e["favicon"]
     except Exception as e:
-        print(f"aviso: rádios indisponíveis: {e}")
-        return []
+        print(f"aviso: logótipos das rádios indisponíveis: {e}")
     out = []
-    for alvo in RADIOS:
-        k = normal(alvo)
-        opcoes = [e for e in estacoes if normal(e.get("name", "")).startswith(k) and e.get("url_resolved")]
-        # preferir nome exato e mais ouvido
-        opcoes.sort(key=lambda e: (normal(e["name"]) != k, -int(e.get("clickcount") or 0)))
-        if not opcoes:
-            print(f"aviso: rádio {alvo} não encontrada")
-            continue
-        e = opcoes[0]
-        logo = f' tvg-logo="{e["favicon"]}"' if e.get("favicon") else ""
-        out.append([f'#EXTINF:-1 radio="true"{logo} group-title="Rádios",{alvo}', e["url_resolved"]])
+    for nome_r, url in RADIOS:
+        k = normal(nome_r)
+        logo = logos.get(k) or next((v for kk, v in logos.items() if kk.startswith(k)), "")
+        attr = f' tvg-logo="{logo}"' if logo else ""
+        out.append([f'#EXTINF:-1 radio="true"{attr} group-title="Rádios",{nome_r}', url])
     print(f"rádios: {len(out)}")
     return out
 
