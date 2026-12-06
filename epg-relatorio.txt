@@ -6,41 +6,23 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 52
+Canais com guia: 49
 
 Sem guia:
 TVI Ficção
-ADB TV
-Kuriakos Music
-Maná Church Online
-Maná Cirkev Online
-Maná Iglesia Online
-Maná Igreja Online
-Maná Tserkov' Onlayn
-Maná Église Online
 ON FM
 RFPtv
 Rádio Sines
-TV Maná 1
-TV Maná 2
-TV Maná Brasil
-TV Maná English
-TV Maná Español
-TV Maná Russkiy
-Way TV
-KK TV Angola
 Muzangala TV
 EcoTV
 Reino Infantil
 Televisao Academica
-TV Maná Moçambique
 TV Cidade
 +MaisUm
 Adesso TV
 Amazon Sat
 Araruna TV
 Aratu On
-Bem Mais TV
 Canal 25 Jundiaí
 Canal 38
 Canal Educação
@@ -48,7 +30,6 @@ Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
 Canal Sete
-Canal UOL
 Catve FM
 Catve Master TV
 Catve2
@@ -62,39 +43,26 @@ ConecTV Brasil
 Conexão TV
 Cultura Fast
 Demais TV
-Despertar TV
 DumDum
 ElyTV
 EUTV
 Fala Litoral
-Fonte TV
-Gospel Cartoon
-Gospel Movie TV
-IMPD TV Worldwide
 ISTV
 J3NEWS TV
-Kuriakos Cine
-Kuriakos Kids
 L!ke
 Lamore Rock Show WebTV
 Loading
 MBC Brasil TV
 Nova Era TV
-Novo Tempo
 NTV
 O Dia TV
 Petlovers TV
 Plena TV
-Plenitude TV
 RBATV
 RecordTV Interior SP
-Rede Familia
-Rede Gospel
-Rede Impacto Gospel TV
 Rede Meio Norte
 Rede Minas
 Rede NGT
-Rede Seculo 21
 Rede SPTV
 RedeTV! Parana
 SBT Interior
@@ -108,9 +76,9 @@ Times Brasil
 TV A Critica
 TV A Folha
 TV Aldeia
-TV Aliança Catarinense
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -118,17 +86,13 @@ TV Clube
 TV Curuça
 TV Câmara
 TV Difusao
-TV Evangelizar
 TV Guarapari
 TV Guará
-TV Life America
 TV Litoral RN
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
 TV Metropole
-TV Padre Cicero
-TV Pai Eterno
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
@@ -136,9 +100,7 @@ TV Series 1 As Panteras
 TV Show Fortaleza
 TV Sim São Mateus
 TV São Raimundo
-TV Terceiro Anjo
 TV UFOP
-TV Universal
 TV Vila Real
 TV Viçosa
 TV Zoom
@@ -205,7 +167,6 @@ TVS Classic Sports
 TVS Sports
 TVS Sports Bureau
 TVS Turbo
-TVS Women Sports
 XFC TV
 Adventure Earth
 Autentic History
