@@ -1,12 +1,15 @@
 Fontes lidas:
 https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 20
+Canais com guia: 52
 
 Sem guia:
 TVI Ficção
-RTP Mundo
 ADB TV
 Kuriakos Music
 Maná Church Online
@@ -40,7 +43,6 @@ Aratu On
 Bem Mais TV
 Canal 25 Jundiaí
 Canal 38
-Canal do Boi
 Canal Educação
 Canal FDR
 Canal Futura
@@ -51,7 +53,6 @@ Catve FM
 Catve Master TV
 Catve2
 Chroma TV
-CINDIE TV
 Cinturao Verde
 Classique TV
 CNN Brasil
@@ -95,8 +96,6 @@ Rede Minas
 Rede NGT
 Rede Seculo 21
 Rede SPTV
-Rede TV!
-Rede Vida
 RedeTV! Parana
 SBT Interior
 SBT Nacional
@@ -107,9 +106,11 @@ SOU TV
 STZ TV
 Times Brasil
 TV A Critica
+TV A Folha
 TV Aldeia
 TV Aliança Catarinense
 TV Alternativa
+TV Bahia
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -118,10 +119,8 @@ TV Curuça
 TV Câmara
 TV Difusao
 TV Evangelizar
-TV Gazeta
 TV Guarapari
 TV Guará
-TV Justica
 TV Life America
 TV Litoral RN
 TV Mais Maricá
@@ -133,7 +132,6 @@ TV Pai Eterno
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
-TV Senado
 TV Series 1 As Panteras
 TV Show Fortaleza
 TV Sim São Mateus
@@ -146,7 +144,6 @@ TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
-TVCOM Maceió
 TVE RS
 TVitapé
 TVLatinaSat
@@ -155,15 +152,9 @@ TVídeoNews
 UMA TV
 UNISUL TV
 VEJA+ TV
-WooHoo
 3Cat Plats bruts
-Classic Cinema
-FilmRise Classic TV
-FrightFlix
 GREAT! movies
 GREAT! romance
-Hallmark Movies & More
-Scares by Shudder
 Sony One Favoris
 Sony One Hits Action
 Sony One Hits Comedie
@@ -182,17 +173,13 @@ TVS Talk Network
 TVS Tally Ho
 TVS Tavern
 TVS Western Movie
-Watch it Scream!
 WFXT-DT2
-Wu Tang Collection
 Sony One Blacklist
 TVE Star
 TVE Star HD
 American Ninja Warrior
-beIN SPORTS XTRA
 Esport3
 Eurovision Sport
-FIFA+
 FIFA+ French
 FIFA+ German
 FIFA+ Hispanic America
@@ -204,12 +191,9 @@ FIFA+ Women
 Horse & Country TV
 Inter TV
 L'Equipe
-NBC Sports NOW
 Racer Network
-Racer Select
 Rally TV
 Real Madrid TV
-Slopes TV
 Sportitalia Solocalcio
 Sports First TV
 talkSPORT
@@ -221,15 +205,11 @@ TVS Sports
 TVS Sports Bureau
 TVS Turbo
 TVS Women Sports
-Willow Sports
 XFC TV
 Adventure Earth
 Autentic History
-Bloomberg Originals
-Court TV
 Curiosity NOW EN
 Dateline 24/7
-Documentary+
 Fun Roads
 Italiana
 NatureTime
@@ -238,22 +218,14 @@ Terra Mater WILD
 TVS Travel Network
 ADN TV+
 Boing HD
-Camp Spoopy
 Gong
 Kartoon Channel!
 KiKA
 MeTV Toons
-SKWAD
 Smurf TV
-Sonic TV
 Tiny Pop
-Toon Goggles
-ToonGoggles
 TVS Hi Tops
 TVS Pinball Network
 Watch it KID!
-Yu-Gi-Oh!
 Camera Smile
-Mr Bean Live Action
-SNL Vault
 TVS Comedy Network
