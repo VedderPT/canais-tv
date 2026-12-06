@@ -30,6 +30,7 @@ Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
 Canal Sete
+Canal UOL
 Catve FM
 Catve Master TV
 Catve2

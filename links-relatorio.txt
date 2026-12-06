@@ -1,4 +1,4 @@
-antigo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
+novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 antigo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
@@ -36,6 +36,7 @@ novo	canal-fdr	https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4d
 novo	canal-futura	http://170.83.16.50/FUTURA/index.m3u8
 novo	canal-metropolitano-de-noticias	https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 novo	canal-sete	http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
+novo	canal-uol	https://video24.mais.uol.com.br/live/6146.m3u8
 novo	catve-fm	https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 novo	catve-master-tv	https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 novo	catve2	https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
