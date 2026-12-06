@@ -38,8 +38,14 @@ CORRECOES = {
 EPG_FONTES = [
     "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_BR1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz",
     "https://www.open-epg.com/files/portugal1.xml.gz",
 ]
+# Nomes diferentes para o mesmo canal no guia
+EPG_ALIASES = {"RTP Mundo": "RTP Internacional", "RTP Noticias": "RTP Notícias"}
 EPG_URL = "https://vedderpt.github.io/canais-tv/epg.xml.gz"
 
 LUSOFONOS = [("pt", "Portugal - Outros"), ("ao", "Angola"), ("mz", "Moçambique"), ("cv", "Cabo Verde"), ("br", "Brasil")]
@@ -182,7 +188,7 @@ def acrescentar_epg(blocos_finais):
     ligados, sem_guia = {}, []
     for b in blocos_finais:
         n = b[0].split(",", 1)[1]
-        k = normal(n)
+        k = normal(EPG_ALIASES.get(n, n))
         alvo = canais_epg.get(k) or canais_epg.get(normal(tvg_id(b).split("@")[0]))
         if alvo and programas.get(alvo[0]):
             por_atributo(b, "tvg-id", alvo[0])
