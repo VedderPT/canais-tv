@@ -9,7 +9,7 @@ https://vedderpt.github.io/canais-tv/c/rtp-2.m3u8
 #EXTVLCOPT:http-referrer=https://sic.pt/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
 https://vedderpt.github.io/canais-tv/c/sic.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-id="TVI.HD.pt" tvg-logo="https://i.imgur.com/H8Tgl7m.png" group-title="Portugal - Generalistas",TVI
+#EXTINF:-1 tvg-chno="4" tvg-id="TVI.HD.pt" tvg-logo="https://i.imgur.com/H9AZgJq.png" group-title="Portugal - Generalistas",TVI
 https://vedderpt.github.io/canais-tv/c/tvi.m3u8
 #EXTINF:-1 tvg-chno="5" tvg-id="RTP.Notícias.HD.pt" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" group-title="Portugal - Informação",RTP Noticias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
@@ -48,11 +48,11 @@ https://vedderpt.github.io/canais-tv/c/on-fm.m3u8
 https://vedderpt.github.io/canais-tv/c/rfptv.m3u8
 #EXTINF:-1 tvg-chno="32" tvg-logo="https://i.imgur.com/Oe6F1nL.png" tvg-id="RadioSines.pt@SD" group-title="Portugal - Outros",Rádio Sines
 https://vedderpt.github.io/canais-tv/c/radio-sines.m3u8
-#EXTINF:-1 tvg-chno="33" tvg-id="V+TVI.pt" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/e/ef/V%2BTVI_Logo.png" group-title="Portugal - Outros",V+ TVI
+#EXTINF:-1 tvg-chno="33" tvg-id="V+TVI.pt" tvg-logo="https://i.imgur.com/HHHCHCT.png" group-title="Portugal - Outros",V+ TVI
 https://vedderpt.github.io/canais-tv/c/v-tvi.m3u8
 #EXTINF:-1 tvg-chno="60" radio="true" tvg-logo="https://www.celsoazevedo.com/files/2022/antena-1.png" group-title="Rádios",Antena 1
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
-#EXTINF:-1 tvg-chno="61" radio="true" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/3-363718101410.png?q=10&v=3&w=275" group-title="Rádios",Antena 2
+#EXTINF:-1 tvg-chno="61" radio="true" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-jazzin.png" group-title="Rádios",Antena 2
 https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8
 #EXTINF:-1 tvg-chno="62" radio="true" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/1-143718101410.png?q=10&v=3&w=275" group-title="Rádios",Antena 3
 https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8
@@ -205,23 +205,23 @@ https://vedderpt.github.io/canais-tv/c/sbt-news.m3u8
 https://vedderpt.github.io/canais-tv/c/sbt-nova-mutum.m3u8
 #EXTINF:-1 tvg-chno="257" tvg-id="" group-title="Brasil",Slime
 https://slime.x1co.com.br/hls/stream.m3u8
-#EXTINF:-1 tvg-chno="258" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" tvg-id="SOUTV.br@SD" group-title="Brasil",SOU TV
-https://vedderpt.github.io/canais-tv/c/sou-tv.m3u8
-#EXTINF:-1 tvg-chno="259" tvg-logo="https://i.imgur.com/SeF2I7q.png" tvg-id="STZTV.br@SD" group-title="Brasil",STZ TV
+#EXTINF:-1 tvg-chno="258" tvg-logo="https://i.imgur.com/SeF2I7q.png" tvg-id="STZTV.br@SD" group-title="Brasil",STZ TV
 https://vedderpt.github.io/canais-tv/c/stz-tv.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" tvg-id="TimesBrasil.br@SD" group-title="Brasil",Times Brasil
+#EXTINF:-1 tvg-chno="259" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" tvg-id="TimesBrasil.br@SD" group-title="Brasil",Times Brasil
 https://vedderpt.github.io/canais-tv/c/times-brasil.m3u8
-#EXTINF:-1 tvg-chno="261" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-id="TVACritica.br@SD" group-title="Brasil",TV A Critica
+#EXTINF:-1 tvg-chno="260" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-id="TVACritica.br@SD" group-title="Brasil",TV A Critica
 https://vedderpt.github.io/canais-tv/c/tv-a-critica.m3u8
-#EXTINF:-1 tvg-chno="262" tvg-logo="https://i.imgur.com/I7XGMhj.png" tvg-id="TVAFolha.br@SD" group-title="Brasil",TV A Folha
+#EXTINF:-1 tvg-chno="261" tvg-logo="https://i.imgur.com/I7XGMhj.png" tvg-id="TVAFolha.br@SD" group-title="Brasil",TV A Folha
 https://vedderpt.github.io/canais-tv/c/tv-a-folha.m3u8
-#EXTINF:-1 tvg-chno="263" tvg-logo="https://i.imgur.com/rsfnv4Z.png" tvg-id="TVAldeia.br@SD" group-title="Brasil",TV Aldeia
+#EXTINF:-1 tvg-chno="262" tvg-logo="https://i.imgur.com/rsfnv4Z.png" tvg-id="TVAldeia.br@SD" group-title="Brasil",TV Aldeia
 https://vedderpt.github.io/canais-tv/c/tv-aldeia.m3u8
-#EXTINF:-1 tvg-chno="264" tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-id="TVAlternativa.br@SD" group-title="Brasil",TV Alternativa
+#EXTINF:-1 tvg-chno="263" tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-id="TVAlternativa.br@SD" group-title="Brasil",TV Alternativa
 https://vedderpt.github.io/canais-tv/c/tv-alternativa.m3u8
-#EXTINF:-1 tvg-chno="265" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-id="TVBahia.br@HD" group-title="Brasil",TV Bahia
+#EXTINF:-1 tvg-chno="264" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-id="TVBahia.br@HD" group-title="Brasil",TV Bahia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 https://vedderpt.github.io/canais-tv/c/tv-bahia.m3u8
+#EXTINF:-1 tvg-chno="265" tvg-logo="https://i.imgur.com/noqGfuy.png" tvg-id="TVBrasilOeste.br@SD" group-title="Brasil",TV Brasil Oeste
+https://vedderpt.github.io/canais-tv/c/tv-brasil-oeste.m3u8
 #EXTINF:-1 tvg-chno="266" tvg-logo="https://i.imgur.com/J2EAZPS.png" tvg-id="TVBrusque.br@SD" group-title="Brasil",TV Brusque
 https://vedderpt.github.io/canais-tv/c/tv-brusque.m3u8
 #EXTINF:-1 tvg-chno="267" tvg-logo="https://i.imgur.com/naVyW1Z.png" tvg-id="TVCaravelas.br@SD" group-title="Brasil",TV Caravelas
@@ -289,21 +289,19 @@ https://vedderpt.github.io/canais-tv/c/tvcom-df.m3u8
 https://vedderpt.github.io/canais-tv/c/tvcom-maceio.m3u8
 #EXTINF:-1 tvg-chno="297" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png" tvg-id="TVEBahia.br@SD" group-title="Brasil",TVE RS
 https://vedderpt.github.io/canais-tv/c/tve-rs.m3u8
-#EXTINF:-1 tvg-chno="298" tvg-logo="https://i.imgur.com/XeqcwKe.png" tvg-id="TVitape.br@SD" group-title="Brasil",TVitapé
-https://vedderpt.github.io/canais-tv/c/tvitape.m3u8
-#EXTINF:-1 tvg-chno="299" tvg-logo="https://latinasat.com.br/logo.png" tvg-id="TVLatinaSat.br@HD" group-title="Brasil",TVLatinaSat
+#EXTINF:-1 tvg-chno="298" tvg-logo="https://latinasat.com.br/logo.png" tvg-id="TVLatinaSat.br@HD" group-title="Brasil",TVLatinaSat
 https://vedderpt.github.io/canais-tv/c/tvlatinasat.m3u8
-#EXTINF:-1 tvg-chno="300" tvg-logo="https://i.imgur.com/zoHBxn1.png" tvg-id="TVNBN.br@SD" group-title="Brasil",TVNBN
+#EXTINF:-1 tvg-chno="299" tvg-logo="https://i.imgur.com/zoHBxn1.png" tvg-id="TVNBN.br@SD" group-title="Brasil",TVNBN
 https://vedderpt.github.io/canais-tv/c/tvnbn.m3u8
-#EXTINF:-1 tvg-chno="301" tvg-logo="https://i.imgur.com/vstHOYx.png" tvg-id="TVideoNews.br@SD" group-title="Brasil",TVídeoNews
+#EXTINF:-1 tvg-chno="300" tvg-logo="https://i.imgur.com/vstHOYx.png" tvg-id="TVideoNews.br@SD" group-title="Brasil",TVídeoNews
 https://vedderpt.github.io/canais-tv/c/tvideonews.m3u8
-#EXTINF:-1 tvg-chno="302" tvg-logo="https://i.imgur.com/m0RVb79.png" tvg-id="UMATV.br@HD" group-title="Brasil",UMA TV
+#EXTINF:-1 tvg-chno="301" tvg-logo="https://i.imgur.com/m0RVb79.png" tvg-id="UMATV.br@HD" group-title="Brasil",UMA TV
 https://vedderpt.github.io/canais-tv/c/uma-tv.m3u8
-#EXTINF:-1 tvg-chno="303" tvg-logo="https://i.imgur.com/N0TvAFz.png" tvg-id="UnisulTV.br@SD" group-title="Brasil",UNISUL TV
+#EXTINF:-1 tvg-chno="302" tvg-logo="https://i.imgur.com/N0TvAFz.png" tvg-id="UnisulTV.br@SD" group-title="Brasil",UNISUL TV
 https://vedderpt.github.io/canais-tv/c/unisul-tv.m3u8
-#EXTINF:-1 tvg-chno="304" tvg-logo="https://i.imgur.com/n0pxHo4.png" tvg-id="VEJAPlusTV.br@HD" group-title="Brasil",VEJA+ TV
+#EXTINF:-1 tvg-chno="303" tvg-logo="https://i.imgur.com/n0pxHo4.png" tvg-id="VEJAPlusTV.br@HD" group-title="Brasil",VEJA+ TV
 https://vedderpt.github.io/canais-tv/c/veja-tv.m3u8
-#EXTINF:-1 tvg-chno="305" tvg-id="Woohoo.br" tvg-logo="https://i.imgur.com/me622pa.png" group-title="Brasil",WooHoo
+#EXTINF:-1 tvg-chno="304" tvg-id="Woohoo.br" tvg-logo="https://i.imgur.com/me622pa.png" group-title="Brasil",WooHoo
 https://vedderpt.github.io/canais-tv/c/woohoo.m3u8
 #EXTINF:-1 tvg-chno="500" tvg-logo="https://i.imgur.com/49ZENis.png" tvg-id="3CatPlatsbruts.es@SD" group-title="Filmes",3Cat Plats bruts
 https://vedderpt.github.io/canais-tv/c/3cat-plats-bruts.m3u8

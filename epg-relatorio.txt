@@ -71,7 +71,6 @@ SBT Nacional
 SBT News
 SBT Nova Mutum
 Slime
-SOU TV
 STZ TV
 Times Brasil
 TV A Critica
@@ -79,6 +78,7 @@ TV A Folha
 TV Aldeia
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -108,7 +108,6 @@ TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
-TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
