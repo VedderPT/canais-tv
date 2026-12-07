@@ -40,7 +40,6 @@ Classique TV
 CNN Brasil
 COM Brasil
 Conecta Mais TV
-ConecTV Brasil
 Conexão TV
 Cultura Fast
 Demais TV
@@ -79,7 +78,6 @@ TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
-TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -104,6 +102,7 @@ TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
+TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
