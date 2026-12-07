@@ -3,12 +3,12 @@
 #EXT-X-SESSION-DATA:DATA-ID="eyevinn.tv.session.id",VALUE="tg_cs"
 #EXT-X-SESSION-DATA:DATA-ID="eyevinn.tv.eventstream",VALUE="/eventstream/tg_cs"
 #EXT-X-STREAM-INF:BANDWIDTH=2300000,CODECS="mp4a.40.2,avc1.42C01E",RESOLUTION=1280x720
-https://stream.ads.ottera.tv/cl/261206dcar2qjlnl4s73fn1460/1280x720_2300000_0_f.m3u8?i=475_269
+https://stream.ads.ottera.tv/cl/261207dcb0n4bii5fs73e8k0jg/1280x720_2300000_0_f.m3u8?i=475_269
 #EXT-X-STREAM-INF:BANDWIDTH=1400000,CODECS="mp4a.40.2,avc1.42C01E",RESOLUTION=1280x720
-https://stream.ads.ottera.tv/cl/261206dcar2qjlnl4s73fn1460/1280x720_1400000_1_f.m3u8?i=475_269
+https://stream.ads.ottera.tv/cl/261207dcb0n4bii5fs73e8k0jg/1280x720_1400000_1_f.m3u8?i=475_269
 #EXT-X-STREAM-INF:BANDWIDTH=350000,CODECS="mp4a.40.2,avc1.42C01E",RESOLUTION=640x360
-https://stream.ads.ottera.tv/cl/261206dcar2qjlnl4s73fn1460/640x360_350000_2_f.m3u8?i=475_269
+https://stream.ads.ottera.tv/cl/261207dcb0n4bii5fs73e8k0jg/640x360_350000_2_f.m3u8?i=475_269
 #EXT-X-STREAM-INF:BANDWIDTH=550000,CODECS="mp4a.40.2,avc1.42C01E",RESOLUTION=854x480
-https://stream.ads.ottera.tv/cl/261206dcar2qjlnl4s73fn1460/854x480_550000_3_f.m3u8?i=475_269
+https://stream.ads.ottera.tv/cl/261207dcb0n4bii5fs73e8k0jg/854x480_550000_3_f.m3u8?i=475_269
 #EXT-X-STREAM-INF:BANDWIDTH=900000,CODECS="mp4a.40.2,avc1.42C01E",RESOLUTION=960x540
-https://stream.ads.ottera.tv/cl/261206dcar2qjlnl4s73fn1460/960x540_900000_4_f.m3u8?i=475_269
+https://stream.ads.ottera.tv/cl/261207dcb0n4bii5fs73e8k0jg/960x540_900000_4_f.m3u8?i=475_269

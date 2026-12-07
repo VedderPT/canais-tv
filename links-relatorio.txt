@@ -1,14 +1,14 @@
-novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
+antigo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 antigo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-antigo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+novo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
 antigo	sic-noticias	https://sicnot.live.impresa.pt/sicnot.m3u8
 novo	cnn-portugal	https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 novo	artv-canal-parlamento	https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 novo	tvi-ficcao	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
 novo	tvi-reality	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
-novo	rtp-memoria	https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
+antigo	rtp-memoria	https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
 novo	rtp-acores	https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
 novo	rtp-madeira	https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
 novo	porto-canal	https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
@@ -35,7 +35,7 @@ novo	canal-educacao	https://canaleducacao-stream.ebc.com.br/index.m3u8
 novo	canal-fdr	https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 novo	canal-futura	http://170.83.16.50/FUTURA/index.m3u8
 novo	canal-metropolitano-de-noticias	https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
-novo	canal-sete	http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
+antigo	canal-sete	http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 novo	canal-uol	https://video24.mais.uol.com.br/live/6146.m3u8
 novo	catve-fm	https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 novo	catve-master-tv	https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
@@ -85,7 +85,7 @@ novo	sou-tv	https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 novo	stz-tv	https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 novo	times-brasil	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 novo	tv-a-critica	https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-novo	tv-a-folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
+antigo	tv-a-folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 novo	tv-aldeia	https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 novo	tv-alternativa	https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 novo	tv-bahia	http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
