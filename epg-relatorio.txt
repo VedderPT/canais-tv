@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 49
+Canais com guia: 50
 
 Sem guia:
 TVI Ficção
@@ -71,13 +71,14 @@ SBT Nacional
 SBT News
 SBT Nova Mutum
 Slime
+SOU TV
 STZ TV
 Times Brasil
 TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Bahia
+TV Arapuan
 TV Brasil Oeste
 TV Brusque
 TV Caravelas
@@ -99,15 +100,16 @@ TV Petropolis
 TV Series 1 As Panteras
 TV Show Fortaleza
 TV Sim São Mateus
+TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
-TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
+TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
