@@ -29,6 +29,7 @@ Canal Educação
 Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
+Canal Sete
 Canal UOL
 Catve FM
 Catve Master TV
@@ -78,7 +79,9 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
+TV Arapuan
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -88,7 +91,6 @@ TV Câmara
 TV Difusao
 TV Guarapari
 TV Guará
-TV Litoral RN
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo

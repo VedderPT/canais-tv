@@ -1,8 +1,8 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=5251072,CODECS="avc1.4d4029,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=29.97
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w2103720668_b5251072.m3u8
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w1938077865_b5251072.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=1781072,CODECS="avc1.4d4028,mp4a.40.2",RESOLUTION=1024x576,FRAME-RATE=29.97
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w2103720668_b1631072.m3u8
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w1938077865_b1631072.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=1231072,CODECS="avc1.4d4020,mp4a.40.2",RESOLUTION=640x360,FRAME-RATE=29.97
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w2103720668_b1131072.m3u8
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w1938077865_b1131072.m3u8
