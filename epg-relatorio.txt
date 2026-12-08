@@ -29,7 +29,6 @@ Canal Educação
 Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
-Canal Sete
 Canal UOL
 Catve FM
 Catve Master TV
@@ -79,7 +78,6 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Arapuan
 TV Bahia
 TV Brusque
 TV Caravelas
