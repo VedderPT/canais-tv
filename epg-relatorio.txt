@@ -40,6 +40,7 @@ Classique TV
 CNN Brasil
 COM Brasil
 Conecta Mais TV
+ConecTV Brasil
 Conexão TV
 Cultura Fast
 Demais TV
@@ -73,11 +74,13 @@ Slime
 SOU TV
 STZ TV
 Times Brasil
+Tooncast Brasil
 TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
+TV Bahia
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba

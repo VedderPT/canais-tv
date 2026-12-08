@@ -1,10 +1,10 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
-#EXT-X-MEDIA:LANGUAGE="eng",AUTOSELECT=YES,FORCED=NO,TYPE=SUBTITLES,URI="https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/57692505-55f9-411a-bd07-70546fa1998a/3.m3u8",GROUP-ID="subs",DEFAULT=YES,NAME="caption_1"
+#EXT-X-MEDIA:LANGUAGE="eng",AUTOSELECT=YES,FORCED=NO,TYPE=SUBTITLES,URI="https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/edd9a532-f074-4ca4-a887-d6db2eae89cf/3.m3u8",GROUP-ID="subs",DEFAULT=YES,NAME="caption_1"
 #EXT-X-STREAM-INF:CODECS="avc1.640029,mp4a.40.2",AVERAGE-BANDWIDTH=1222701,RESOLUTION=640x360,SUBTITLES="subs",FRAME-RATE=29.97,BANDWIDTH=1222701
-https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/57692505-55f9-411a-bd07-70546fa1998a/0.m3u8
+https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/edd9a532-f074-4ca4-a887-d6db2eae89cf/0.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.640029,mp4a.40.2",AVERAGE-BANDWIDTH=2035016,RESOLUTION=960x540,SUBTITLES="subs",FRAME-RATE=29.97,BANDWIDTH=2035016
-https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/57692505-55f9-411a-bd07-70546fa1998a/1.m3u8
+https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/edd9a532-f074-4ca4-a887-d6db2eae89cf/1.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.640029,mp4a.40.2",AVERAGE-BANDWIDTH=3046884,RESOLUTION=1280x720,SUBTITLES="subs",FRAME-RATE=29.97,BANDWIDTH=3046884
-https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/57692505-55f9-411a-bd07-70546fa1998a/2.m3u8
+https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/edd9a532-f074-4ca4-a887-d6db2eae89cf/2.m3u8
