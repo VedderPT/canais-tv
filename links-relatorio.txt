@@ -79,7 +79,7 @@ novo	rede-sptv	https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 novo	rede-tv	http://170.83.16.50/REDE_TV/index.m3u8
 novo	rede-tv-mais	https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 novo	redetv-parana	https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
-antigo	sbt-nacional	https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+novo	sbt-nacional	https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 novo	sbt-news	https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 novo	sbt-nova-mutum	https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 direto	slime	https://slime.x1co.com.br/hls/stream.m3u8
@@ -93,6 +93,7 @@ novo	tv-aldeia	https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u
 novo	tv-alternativa	https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 novo	tv-arapuan	https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 novo	tv-bahia	http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
+antigo	tv-brasil-oeste	https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 novo	tv-brusque	https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 novo	tv-caravelas	https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 novo	tv-cidade-verde-cuiaba	https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
@@ -104,6 +105,7 @@ novo	tv-gazeta	http://186.219.52.187/gazeta/index.m3u8
 novo	tv-guarapari	https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 novo	tv-guara	https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 novo	tv-justica	http://170.83.16.50/TV_JUSTICA/index.m3u8
+novo	tv-litoral-rn	https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
 novo	tv-mais-marica	https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 novo	tv-marajoara	https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 novo	tv-mega-brejo	https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
@@ -124,6 +126,7 @@ novo	tv-zoom	https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3
 novo	tv-pet	https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 novo	tvcom-df	https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 novo	tvcom-maceio	https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
+novo	tve-rs	http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 novo	tvitape	https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 novo	tvlatinasat	https://www.latinasat.com.br/hls/live/stream/index.m3u8
 novo	tvnbn	https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
