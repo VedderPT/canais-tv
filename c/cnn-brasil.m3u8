@@ -12,6 +12,6 @@ https://d25usgadhphvwi.cloudfront.net/hls/stv-plus1280x720/playlist.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=1357059,AVERAGE-BANDWIDTH=1300000,RESOLUTION=960x540,FRAME-RATE=30,CODECS="hvc1.main.main.3.B0,mp4a.40.2"
 https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-960x540/playlist.m3u8
 
-#EXT-X-STREAM-INF:BANDWIDTH=877333,AVERAGE-BANDWIDTH=850000,RESOLUTION=640x360,FRAME-RATE=30,CODECS="hvc1.main.main.2.1.B0,mp4a.40.2"
+#EXT-X-STREAM-INF:BANDWIDTH=877333,AVERAGE-BANDWIDTH=849999,RESOLUTION=640x360,FRAME-RATE=30,CODECS="hvc1.main.main.2.1.B0,mp4a.40.2"
 https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-640x360/playlist.m3u8
 

@@ -225,11 +225,11 @@ https://vedderpt.github.io/canais-tv/c/tv-a-folha.m3u8
 https://vedderpt.github.io/canais-tv/c/tv-aldeia.m3u8
 #EXTINF:-1 tvg-chno="266" tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-id="TVAlternativa.br@SD" group-title="Brasil",TV Alternativa
 https://vedderpt.github.io/canais-tv/c/tv-alternativa.m3u8
-#EXTINF:-1 tvg-chno="267" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-id="TVBahia.br@HD" group-title="Brasil",TV Bahia
+#EXTINF:-1 tvg-chno="267" tvg-logo="https://i.imgur.com/3395A2h.png" tvg-id="TVArapuan.br@SD" group-title="Brasil",TV Arapuan
+https://vedderpt.github.io/canais-tv/c/tv-arapuan.m3u8
+#EXTINF:-1 tvg-chno="268" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-id="TVBahia.br@HD" group-title="Brasil",TV Bahia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 https://vedderpt.github.io/canais-tv/c/tv-bahia.m3u8
-#EXTINF:-1 tvg-chno="268" tvg-logo="https://i.imgur.com/noqGfuy.png" tvg-id="TVBrasilOeste.br@SD" group-title="Brasil",TV Brasil Oeste
-https://vedderpt.github.io/canais-tv/c/tv-brasil-oeste.m3u8
 #EXTINF:-1 tvg-chno="269" tvg-logo="https://i.imgur.com/J2EAZPS.png" tvg-id="TVBrusque.br@SD" group-title="Brasil",TV Brusque
 https://vedderpt.github.io/canais-tv/c/tv-brusque.m3u8
 #EXTINF:-1 tvg-chno="270" tvg-logo="https://i.imgur.com/naVyW1Z.png" tvg-id="TVCaravelas.br@SD" group-title="Brasil",TV Caravelas

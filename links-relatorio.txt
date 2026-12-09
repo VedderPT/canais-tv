@@ -1,5 +1,5 @@
 novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
-antigo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
+novo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 novo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
@@ -72,7 +72,7 @@ novo	rbatv	https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/pl
 novo	recordtv	https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 direto	recordtv-interior-sp	http://200.77.176.130:8000/udp/224.0.0.4:49152
 novo	rede-brasil	https://redebrasil.nuvemplay.live/hls/stream.m3u8
-antigo	rede-meio-norte	https://maystreaming.cloudecast.com/redemeio/index.m3u8
+novo	rede-meio-norte	https://maystreaming.cloudecast.com/redemeio/index.m3u8
 novo	rede-minas	https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 novo	rede-ngt	https://isaocorp.cloudecast.com/ngt/index.m3u8
 novo	rede-sptv	https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
@@ -91,8 +91,8 @@ novo	tv-a-critica	https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2
 novo	tv-a-folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 novo	tv-aldeia	https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 novo	tv-alternativa	https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
+novo	tv-arapuan	https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 novo	tv-bahia	http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
-antigo	tv-brasil-oeste	https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 novo	tv-brusque	https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 novo	tv-caravelas	https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 novo	tv-cidade-verde-cuiaba	https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
