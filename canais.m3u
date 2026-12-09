@@ -72,7 +72,7 @@ https://stream-icy.bauermedia.pt/cidade.mp3
 https://stream-icy.bauermedia.pt/smooth.aac
 #EXTINF:-1 tvg-chno="70" radio="true" tvg-logo="http://cdn-radiotime-logos.tunein.com/s6745q.png" group-title="Rádios",Mega Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITSAAC.aac
-#EXTINF:-1 tvg-chno="71" radio="true" tvg-logo="https://www.celsoazevedo.com/files/2024/tsf.png" group-title="Rádios",TSF
+#EXTINF:-1 tvg-chno="71" radio="true" tvg-logo="https://ui-avatars.com/api/?name=TSF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",TSF
 https://tsfdirecto.tsf.pt/tsfdirecto.mp3
 #EXTINF:-1 tvg-chno="72" radio="true" group-title="Rádios",Observador
 https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac
@@ -93,132 +93,132 @@ https://vedderpt.github.io/canais-tv/c/televisao-academica.m3u8
 https://vedderpt.github.io/canais-tv/c/tv-cidade.m3u8
 #EXTINF:-1 tvg-chno="200" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" tvg-id="PlusMaisUm.br@HD" group-title="Brasil",+MaisUm
 https://vedderpt.github.io/canais-tv/c/maisum.m3u8
-#EXTINF:-1 tvg-chno="201" tvg-logo="https://i.imgur.com/KgetM8j.png" tvg-id="AdessoTV.br@SD" group-title="Brasil",Adesso TV
+#EXTINF:-1 tvg-chno="201" tvg-logo="https://i.imgur.com/dWA9y2J.png" tvg-id="1001Noites.br@SD" group-title="Brasil",1001 Noites
+https://vedderpt.github.io/canais-tv/c/1001-noites.m3u8
+#EXTINF:-1 tvg-chno="202" tvg-logo="https://i.imgur.com/KgetM8j.png" tvg-id="AdessoTV.br@SD" group-title="Brasil",Adesso TV
 https://vedderpt.github.io/canais-tv/c/adesso-tv.m3u8
-#EXTINF:-1 tvg-chno="202" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-id="AmazonSat.br@SD" group-title="Brasil",Amazon Sat
+#EXTINF:-1 tvg-chno="203" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-id="AmazonSat.br@SD" group-title="Brasil",Amazon Sat
 https://vedderpt.github.io/canais-tv/c/amazon-sat.m3u8
-#EXTINF:-1 tvg-chno="203" tvg-logo="https://i.imgur.com/jl39ula.png" tvg-id="ArarunaTV.br@SD" group-title="Brasil",Araruna TV
+#EXTINF:-1 tvg-chno="204" tvg-logo="https://i.imgur.com/jl39ula.png" tvg-id="ArarunaTV.br@SD" group-title="Brasil",Araruna TV
 https://vedderpt.github.io/canais-tv/c/araruna-tv.m3u8
-#EXTINF:-1 tvg-chno="204" tvg-logo="https://i.imgur.com/Ht4jCab.png" tvg-id="AratuOn.br@SD" group-title="Brasil",Aratu On
+#EXTINF:-1 tvg-chno="205" tvg-logo="https://i.imgur.com/Ht4jCab.png" tvg-id="AratuOn.br@SD" group-title="Brasil",Aratu On
 https://vedderpt.github.io/canais-tv/c/aratu-on.m3u8
-#EXTINF:-1 tvg-chno="205" tvg-logo="https://i.imgur.com/7igGMwH.png" tvg-id="Canal25Jundiai.br@SD" group-title="Brasil",Canal 25 Jundiaí
+#EXTINF:-1 tvg-chno="206" tvg-logo="https://i.imgur.com/7igGMwH.png" tvg-id="Canal25Jundiai.br@SD" group-title="Brasil",Canal 25 Jundiaí
 https://vedderpt.github.io/canais-tv/c/canal-25-jundiai.m3u8
-#EXTINF:-1 tvg-chno="206" tvg-logo="https://i.imgur.com/co7TCWC.png" tvg-id="Canal38.br@SD" group-title="Brasil",Canal 38
+#EXTINF:-1 tvg-chno="207" tvg-logo="https://i.imgur.com/co7TCWC.png" tvg-id="Canal38.br@SD" group-title="Brasil",Canal 38
 https://vedderpt.github.io/canais-tv/c/canal-38.m3u8
-#EXTINF:-1 tvg-chno="207" tvg-id="Canal.do.Boi.br" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Brasil",Canal do Boi
+#EXTINF:-1 tvg-chno="208" tvg-id="Canal.do.Boi.br" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Brasil",Canal do Boi
 https://vedderpt.github.io/canais-tv/c/canal-do-boi.m3u8
-#EXTINF:-1 tvg-chno="208" tvg-logo="https://i.imgur.com/OOB7nrS.png" tvg-id="CanalEducacao.br@SD" group-title="Brasil",Canal Educação
+#EXTINF:-1 tvg-chno="209" tvg-logo="https://i.imgur.com/OOB7nrS.png" tvg-id="CanalEducacao.br@SD" group-title="Brasil",Canal Educação
 https://vedderpt.github.io/canais-tv/c/canal-educacao.m3u8
-#EXTINF:-1 tvg-chno="209" tvg-logo="https://i.imgur.com/7SE4CkE.png" tvg-id="CanalFDR.br@SD" group-title="Brasil",Canal FDR
+#EXTINF:-1 tvg-chno="210" tvg-logo="https://i.imgur.com/7SE4CkE.png" tvg-id="CanalFDR.br@SD" group-title="Brasil",Canal FDR
 https://vedderpt.github.io/canais-tv/c/canal-fdr.m3u8
-#EXTINF:-1 tvg-chno="210" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-id="CanalFutura.br@SD" group-title="Brasil",Canal Futura
+#EXTINF:-1 tvg-chno="211" tvg-logo="https://i.imgur.com/LgynEBC.png" tvg-id="CanalFutura.br@SD" group-title="Brasil",Canal Futura
 https://vedderpt.github.io/canais-tv/c/canal-futura.m3u8
-#EXTINF:-1 tvg-chno="211" tvg-logo="https://i.imgur.com/G0x4xqa.png" tvg-id="CanalMetropolitanodeNoticias.br@SD" group-title="Brasil",Canal Metropolitano de Noticias
+#EXTINF:-1 tvg-chno="212" tvg-logo="https://i.imgur.com/G0x4xqa.png" tvg-id="CanalMetropolitanodeNoticias.br@SD" group-title="Brasil",Canal Metropolitano de Noticias
 https://vedderpt.github.io/canais-tv/c/canal-metropolitano-de-noticias.m3u8
-#EXTINF:-1 tvg-chno="212" tvg-logo="https://i.imgur.com/0cq0BPp.png" tvg-id="CanalSete.br@SD" group-title="Brasil",Canal Sete
+#EXTINF:-1 tvg-chno="213" tvg-logo="https://i.imgur.com/0cq0BPp.png" tvg-id="CanalSete.br@SD" group-title="Brasil",Canal Sete
 https://vedderpt.github.io/canais-tv/c/canal-sete.m3u8
-#EXTINF:-1 tvg-chno="213" tvg-logo="https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg" tvg-id="CanalUOL.br@SD" group-title="Brasil",Canal UOL
+#EXTINF:-1 tvg-chno="214" tvg-logo="https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg" tvg-id="CanalUOL.br@SD" group-title="Brasil",Canal UOL
 https://vedderpt.github.io/canais-tv/c/canal-uol.m3u8
-#EXTINF:-1 tvg-chno="214" tvg-logo="https://i.imgur.com/w89yw36.png" tvg-id="CatveFM.br@SD" group-title="Brasil",Catve FM
+#EXTINF:-1 tvg-chno="215" tvg-logo="https://i.imgur.com/w89yw36.png" tvg-id="CatveFM.br@SD" group-title="Brasil",Catve FM
 https://vedderpt.github.io/canais-tv/c/catve-fm.m3u8
-#EXTINF:-1 tvg-chno="215" tvg-logo="https://i.imgur.com/4m7Iazm.png" tvg-id="CatveMasterTV.br@SD" group-title="Brasil",Catve Master TV
+#EXTINF:-1 tvg-chno="216" tvg-logo="https://i.imgur.com/4m7Iazm.png" tvg-id="CatveMasterTV.br@SD" group-title="Brasil",Catve Master TV
 https://vedderpt.github.io/canais-tv/c/catve-master-tv.m3u8
-#EXTINF:-1 tvg-chno="216" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-id="Catve2.br@SD" group-title="Brasil",Catve2
+#EXTINF:-1 tvg-chno="217" tvg-logo="https://i.imgur.com/qiVfsfB.png" tvg-id="Catve2.br@SD" group-title="Brasil",Catve2
 https://vedderpt.github.io/canais-tv/c/catve2.m3u8
-#EXTINF:-1 tvg-chno="217" tvg-logo="https://i.imgur.com/SnaIMgj.png" tvg-id="ChromaTV.br@SD" group-title="Brasil",Chroma TV
+#EXTINF:-1 tvg-chno="218" tvg-logo="https://i.imgur.com/SnaIMgj.png" tvg-id="ChromaTV.br@SD" group-title="Brasil",Chroma TV
 https://vedderpt.github.io/canais-tv/c/chroma-tv.m3u8
-#EXTINF:-1 tvg-chno="218" tvg-id="plex.tv.Cindie.TV.plex" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" group-title="Brasil",CINDIE TV
+#EXTINF:-1 tvg-chno="219" tvg-id="plex.tv.Cindie.TV.plex" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" group-title="Brasil",CINDIE TV
 https://vedderpt.github.io/canais-tv/c/cindie-tv.m3u8
-#EXTINF:-1 tvg-chno="219" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" tvg-id="CinturaoVerde.br@SD" group-title="Brasil",Cinturao Verde
+#EXTINF:-1 tvg-chno="220" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png" tvg-id="CinturaoVerde.br@SD" group-title="Brasil",Cinturao Verde
 https://play.redecinturaoverde.com.br/playlist.m3u8
-#EXTINF:-1 tvg-chno="220" tvg-logo="https://i.imgur.com/rHxcraT.png" tvg-id="ClassiqueTV.br@SD" group-title="Brasil",Classique TV
+#EXTINF:-1 tvg-chno="221" tvg-logo="https://i.imgur.com/rHxcraT.png" tvg-id="ClassiqueTV.br@SD" group-title="Brasil",Classique TV
 https://vedderpt.github.io/canais-tv/c/classique-tv.m3u8
-#EXTINF:-1 tvg-chno="221" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png" tvg-id="CNNBrasil.br@SD" group-title="Brasil",CNN Brasil
+#EXTINF:-1 tvg-chno="222" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png" tvg-id="CNNBrasil.br@SD" group-title="Brasil",CNN Brasil
 https://vedderpt.github.io/canais-tv/c/cnn-brasil.m3u8
-#EXTINF:-1 tvg-chno="222" tvg-logo="https://i.imgur.com/GrjGwKM.png" tvg-id="COMBrasil.br@SD" group-title="Brasil",COM Brasil
+#EXTINF:-1 tvg-chno="223" tvg-logo="https://i.imgur.com/GrjGwKM.png" tvg-id="COMBrasil.br@SD" group-title="Brasil",COM Brasil
 https://vedderpt.github.io/canais-tv/c/com-brasil.m3u8
-#EXTINF:-1 tvg-chno="223" tvg-logo="https://i.imgur.com/qHwTWlz.png" tvg-id="ConectaMaisTV.br@SD" group-title="Brasil",Conecta Mais TV
+#EXTINF:-1 tvg-chno="224" tvg-logo="https://i.imgur.com/qHwTWlz.png" tvg-id="ConectaMaisTV.br@SD" group-title="Brasil",Conecta Mais TV
 https://vedderpt.github.io/canais-tv/c/conecta-mais-tv.m3u8
-#EXTINF:-1 tvg-chno="224" tvg-logo="https://i.imgur.com/XN6jjMR.png" tvg-id="ConecTVBrasil.br@SD" group-title="Brasil",ConecTV Brasil
+#EXTINF:-1 tvg-chno="225" tvg-logo="https://i.imgur.com/XN6jjMR.png" tvg-id="ConecTVBrasil.br@SD" group-title="Brasil",ConecTV Brasil
 https://vedderpt.github.io/canais-tv/c/conectv-brasil.m3u8
-#EXTINF:-1 tvg-chno="225" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" tvg-id="ConexaoTV.br@SD" group-title="Brasil",Conexão TV
+#EXTINF:-1 tvg-chno="226" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" tvg-id="ConexaoTV.br@SD" group-title="Brasil",Conexão TV
 https://vedderpt.github.io/canais-tv/c/conexao-tv.m3u8
-#EXTINF:-1 tvg-chno="226" tvg-logo="https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png" tvg-id="CulturaFast.br@SD" group-title="Brasil",Cultura Fast
+#EXTINF:-1 tvg-chno="227" tvg-logo="https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png" tvg-id="CulturaFast.br@SD" group-title="Brasil",Cultura Fast
 https://vedderpt.github.io/canais-tv/c/cultura-fast.m3u8
-#EXTINF:-1 tvg-chno="227" tvg-logo="https://i.imgur.com/Md3xibE.png" tvg-id="DemaisTV.br@SD" group-title="Brasil",Demais TV
+#EXTINF:-1 tvg-chno="228" tvg-logo="https://i.imgur.com/Md3xibE.png" tvg-id="DemaisTV.br@SD" group-title="Brasil",Demais TV
 https://vedderpt.github.io/canais-tv/c/demais-tv.m3u8
-#EXTINF:-1 tvg-chno="228" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" tvg-id="DumDum.br@SD" group-title="Brasil",DumDum
+#EXTINF:-1 tvg-chno="229" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" tvg-id="DumDum.br@SD" group-title="Brasil",DumDum
 https://vedderpt.github.io/canais-tv/c/dumdum.m3u8
-#EXTINF:-1 tvg-chno="229" tvg-logo="https://i.imgur.com/1eHNe91.png" tvg-id="ElyTV.br@SD" group-title="Brasil",ElyTV
+#EXTINF:-1 tvg-chno="230" tvg-logo="https://i.imgur.com/1eHNe91.png" tvg-id="ElyTV.br@SD" group-title="Brasil",ElyTV
 https://vedderpt.github.io/canais-tv/c/elytv.m3u8
-#EXTINF:-1 tvg-chno="230" tvg-logo="https://i.imgur.com/8PxpamC.png" tvg-id="EUTV.br@SD" group-title="Brasil",EUTV
+#EXTINF:-1 tvg-chno="231" tvg-logo="https://i.imgur.com/8PxpamC.png" tvg-id="EUTV.br@SD" group-title="Brasil",EUTV
 https://vedderpt.github.io/canais-tv/c/eutv.m3u8
-#EXTINF:-1 tvg-chno="231" tvg-logo="https://i.imgur.com/NF6PL8O.png" tvg-id="FalaLitoral.br@SD" group-title="Brasil",Fala Litoral
+#EXTINF:-1 tvg-chno="232" tvg-logo="https://i.imgur.com/NF6PL8O.png" tvg-id="FalaLitoral.br@SD" group-title="Brasil",Fala Litoral
 https://vedderpt.github.io/canais-tv/c/fala-litoral.m3u8
-#EXTINF:-1 tvg-chno="232" tvg-logo="https://i.imgur.com/RUKVrOH.png" tvg-id="ISTV.br@SD" group-title="Brasil",ISTV
+#EXTINF:-1 tvg-chno="233" tvg-logo="https://i.imgur.com/RUKVrOH.png" tvg-id="ISTV.br@SD" group-title="Brasil",ISTV
 https://vedderpt.github.io/canais-tv/c/istv.m3u8
-#EXTINF:-1 tvg-chno="233" tvg-logo="https://i.imgur.com/chHsCzB.png" tvg-id="Lke.br@SD" group-title="Brasil",L!ke
+#EXTINF:-1 tvg-chno="234" tvg-logo="https://i.imgur.com/lezIQyL.png" tvg-id="J3NEWSTV.br@SD" group-title="Brasil",J3NEWS TV
+https://vedderpt.github.io/canais-tv/c/j3news-tv.m3u8
+#EXTINF:-1 tvg-chno="235" tvg-logo="https://i.imgur.com/chHsCzB.png" tvg-id="Lke.br@SD" group-title="Brasil",L!ke
 https://vedderpt.github.io/canais-tv/c/l-ke.m3u8
-#EXTINF:-1 tvg-chno="234" tvg-id="LamoreRockShowWebTV.br@SD" group-title="Brasil",Lamore Rock Show WebTV
+#EXTINF:-1 tvg-chno="236" tvg-id="LamoreRockShowWebTV.br@SD" group-title="Brasil",Lamore Rock Show WebTV
 https://vedderpt.github.io/canais-tv/c/lamore-rock-show-webtv.m3u8
-#EXTINF:-1 tvg-chno="235" tvg-logo="https://i.imgur.com/R0aflu1.png" tvg-id="Loading.br@SD" group-title="Brasil",Loading
+#EXTINF:-1 tvg-chno="237" tvg-logo="https://i.imgur.com/R0aflu1.png" tvg-id="Loading.br@SD" group-title="Brasil",Loading
 https://vedderpt.github.io/canais-tv/c/loading.m3u8
-#EXTINF:-1 tvg-chno="236" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" tvg-id="MBCBrasilTV.br@SD" group-title="Brasil",MBC Brasil TV
+#EXTINF:-1 tvg-chno="238" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png" tvg-id="MBCBrasilTV.br@SD" group-title="Brasil",MBC Brasil TV
 https://play.mbcbrasil.tv.br/playlist.m3u8
-#EXTINF:-1 tvg-chno="237" tvg-logo="https://i.imgur.com/IK3F9Uq.png" tvg-id="NovaEraTV.br@SD" group-title="Brasil",Nova Era TV
+#EXTINF:-1 tvg-chno="239" tvg-logo="https://i.imgur.com/IK3F9Uq.png" tvg-id="NovaEraTV.br@SD" group-title="Brasil",Nova Era TV
 https://vedderpt.github.io/canais-tv/c/nova-era-tv.m3u8
-#EXTINF:-1 tvg-chno="238" tvg-logo="https://i.imgur.com/n79nkVC.png" tvg-id="NTV.br@SD" group-title="Brasil",NTV
+#EXTINF:-1 tvg-chno="240" tvg-logo="https://i.imgur.com/n79nkVC.png" tvg-id="NTV.br@SD" group-title="Brasil",NTV
 https://vedderpt.github.io/canais-tv/c/ntv.m3u8
-#EXTINF:-1 tvg-chno="239" tvg-logo="https://i.imgur.com/1LUbAVP.png" tvg-id="ODiaTV.br@SD" group-title="Brasil",O Dia TV
+#EXTINF:-1 tvg-chno="241" tvg-logo="https://i.imgur.com/1LUbAVP.png" tvg-id="ODiaTV.br@SD" group-title="Brasil",O Dia TV
 https://vedderpt.github.io/canais-tv/c/o-dia-tv.m3u8
-#EXTINF:-1 tvg-chno="240" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png" tvg-id="PetloversTV.br@SD" group-title="Brasil",Petlovers TV
+#EXTINF:-1 tvg-chno="242" tvg-logo="https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png" tvg-id="PetloversTV.br@SD" group-title="Brasil",Petlovers TV
 https://vedderpt.github.io/canais-tv/c/petlovers-tv.m3u8
-#EXTINF:-1 tvg-chno="241" tvg-logo="https://i.imgur.com/lH4RT7b.png" tvg-id="PlenaTV.br@SD" group-title="Brasil",Plena TV
+#EXTINF:-1 tvg-chno="243" tvg-logo="https://i.imgur.com/lH4RT7b.png" tvg-id="PlenaTV.br@SD" group-title="Brasil",Plena TV
 https://vedderpt.github.io/canais-tv/c/plena-tv.m3u8
-#EXTINF:-1 tvg-chno="242" tvg-logo="https://i.imgur.com/ZWFxlU1.png" tvg-id="RBATV.br@SD" group-title="Brasil",RBATV
+#EXTINF:-1 tvg-chno="244" tvg-logo="https://i.imgur.com/ZWFxlU1.png" tvg-id="RBATV.br@SD" group-title="Brasil",RBATV
 https://vedderpt.github.io/canais-tv/c/rbatv.m3u8
-#EXTINF:-1 tvg-chno="243" tvg-id="Record.pt" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="Brasil",RecordTV
+#EXTINF:-1 tvg-chno="245" tvg-id="Record.pt" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="Brasil",RecordTV
 https://vedderpt.github.io/canais-tv/c/recordtv.m3u8
-#EXTINF:-1 tvg-chno="244" tvg-logo="https://i.imgur.com/VcHy0fu.png" tvg-id="RecordTVInteriorSP.br@SD" group-title="Brasil",RecordTV Interior SP
+#EXTINF:-1 tvg-chno="246" tvg-logo="https://i.imgur.com/VcHy0fu.png" tvg-id="RecordTVInteriorSP.br@SD" group-title="Brasil",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
-#EXTINF:-1 tvg-chno="245" tvg-id="Rede.Brasil.HD.br" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="Brasil",Rede Brasil
+#EXTINF:-1 tvg-chno="247" tvg-id="Rede.Brasil.HD.br" tvg-logo="https://i.imgur.com/TXJKwzZ.png" group-title="Brasil",Rede Brasil
 https://vedderpt.github.io/canais-tv/c/rede-brasil.m3u8
-#EXTINF:-1 tvg-chno="246" tvg-logo="https://i.imgur.com/KVdTi0M.png" tvg-id="RedeMeioNorte.br@SD" group-title="Brasil",Rede Meio Norte
+#EXTINF:-1 tvg-chno="248" tvg-logo="https://i.imgur.com/KVdTi0M.png" tvg-id="RedeMeioNorte.br@SD" group-title="Brasil",Rede Meio Norte
 https://vedderpt.github.io/canais-tv/c/rede-meio-norte.m3u8
-#EXTINF:-1 tvg-chno="247" tvg-logo="https://i.imgur.com/MtQWAHv.png" tvg-id="RedeMinas.br@SD" group-title="Brasil",Rede Minas
+#EXTINF:-1 tvg-chno="249" tvg-logo="https://i.imgur.com/MtQWAHv.png" tvg-id="RedeMinas.br@SD" group-title="Brasil",Rede Minas
 https://vedderpt.github.io/canais-tv/c/rede-minas.m3u8
-#EXTINF:-1 tvg-chno="248" tvg-logo="https://i.imgur.com/ZFN1R4B.png" tvg-id="RedeNGT.br@SD" group-title="Brasil",Rede NGT
+#EXTINF:-1 tvg-chno="250" tvg-logo="https://i.imgur.com/ZFN1R4B.png" tvg-id="RedeNGT.br@SD" group-title="Brasil",Rede NGT
 https://vedderpt.github.io/canais-tv/c/rede-ngt.m3u8
-#EXTINF:-1 tvg-chno="249" tvg-logo="https://i.imgur.com/kh3LGAP.png" tvg-id="RedeSPTV.br@SD" group-title="Brasil",Rede SPTV
+#EXTINF:-1 tvg-chno="251" tvg-logo="https://i.imgur.com/kh3LGAP.png" tvg-id="RedeSPTV.br@SD" group-title="Brasil",Rede SPTV
 https://vedderpt.github.io/canais-tv/c/rede-sptv.m3u8
-#EXTINF:-1 tvg-chno="250" tvg-id="Rede.TV.br" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="Brasil",Rede TV!
+#EXTINF:-1 tvg-chno="252" tvg-id="Rede.TV.br" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="Brasil",Rede TV!
 https://vedderpt.github.io/canais-tv/c/rede-tv.m3u8
-#EXTINF:-1 tvg-chno="251" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" tvg-id="RedeTVMais.br@SD" group-title="Brasil",Rede TV! Mais
+#EXTINF:-1 tvg-chno="253" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" tvg-id="RedeTVMais.br@SD" group-title="Brasil",Rede TV! Mais
 https://vedderpt.github.io/canais-tv/c/rede-tv-mais.m3u8
-#EXTINF:-1 tvg-chno="252" tvg-logo="https://i.imgur.com/D8R0Af4.png" tvg-id="RedeTVParana.br@SD" group-title="Brasil",RedeTV! Parana
+#EXTINF:-1 tvg-chno="254" tvg-logo="https://i.imgur.com/D8R0Af4.png" tvg-id="RedeTVParana.br@SD" group-title="Brasil",RedeTV! Parana
 https://vedderpt.github.io/canais-tv/c/redetv-parana.m3u8
-#EXTINF:-1 tvg-chno="253" tvg-logo="https://i.imgur.com/IkZfa4j.png" tvg-id="SBTInterior.br@SD" group-title="Brasil",SBT Interior
-https://vedderpt.github.io/canais-tv/c/sbt-interior.m3u8
-#EXTINF:-1 tvg-chno="254" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-id="SBTNacional.br@SD" group-title="Brasil",SBT Nacional
+#EXTINF:-1 tvg-chno="255" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-id="SBTNacional.br@SD" group-title="Brasil",SBT Nacional
 https://vedderpt.github.io/canais-tv/c/sbt-nacional.m3u8
-#EXTINF:-1 tvg-chno="255" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" tvg-id="SBTNews.br@SD" group-title="Brasil",SBT News
+#EXTINF:-1 tvg-chno="256" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" tvg-id="SBTNews.br@SD" group-title="Brasil",SBT News
 https://vedderpt.github.io/canais-tv/c/sbt-news.m3u8
-#EXTINF:-1 tvg-chno="256" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" tvg-id="SBTNovaMutum.br@SD" group-title="Brasil",SBT Nova Mutum
+#EXTINF:-1 tvg-chno="257" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" tvg-id="SBTNovaMutum.br@SD" group-title="Brasil",SBT Nova Mutum
 https://vedderpt.github.io/canais-tv/c/sbt-nova-mutum.m3u8
-#EXTINF:-1 tvg-chno="257" tvg-id="" group-title="Brasil",Slime
+#EXTINF:-1 tvg-chno="258" tvg-id="" group-title="Brasil",Slime
 https://slime.x1co.com.br/hls/stream.m3u8
-#EXTINF:-1 tvg-chno="258" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" tvg-id="SOUTV.br@SD" group-title="Brasil",SOU TV
+#EXTINF:-1 tvg-chno="259" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png" tvg-id="SOUTV.br@SD" group-title="Brasil",SOU TV
 https://vedderpt.github.io/canais-tv/c/sou-tv.m3u8
-#EXTINF:-1 tvg-chno="259" tvg-logo="https://i.imgur.com/SeF2I7q.png" tvg-id="STZTV.br@SD" group-title="Brasil",STZ TV
+#EXTINF:-1 tvg-chno="260" tvg-logo="https://i.imgur.com/SeF2I7q.png" tvg-id="STZTV.br@SD" group-title="Brasil",STZ TV
 https://vedderpt.github.io/canais-tv/c/stz-tv.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" tvg-id="TimesBrasil.br@SD" group-title="Brasil",Times Brasil
+#EXTINF:-1 tvg-chno="261" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png" tvg-id="TimesBrasil.br@SD" group-title="Brasil",Times Brasil
 https://vedderpt.github.io/canais-tv/c/times-brasil.m3u8
-#EXTINF:-1 tvg-chno="261" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" tvg-id="TooncastBrasil.br@SD" group-title="Brasil",Tooncast Brasil
+#EXTINF:-1 tvg-chno="262" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" tvg-id="TooncastBrasil.br@SD" group-title="Brasil",Tooncast Brasil
 https://vedderpt.github.io/canais-tv/c/tooncast-brasil.m3u8
-#EXTINF:-1 tvg-chno="262" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-id="TVACritica.br@SD" group-title="Brasil",TV A Critica
+#EXTINF:-1 tvg-chno="263" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-id="TVACritica.br@SD" group-title="Brasil",TV A Critica
 https://vedderpt.github.io/canais-tv/c/tv-a-critica.m3u8
-#EXTINF:-1 tvg-chno="263" tvg-logo="https://i.imgur.com/I7XGMhj.png" tvg-id="TVAFolha.br@SD" group-title="Brasil",TV A Folha
-https://vedderpt.github.io/canais-tv/c/tv-a-folha.m3u8
 #EXTINF:-1 tvg-chno="264" tvg-logo="https://i.imgur.com/rsfnv4Z.png" tvg-id="TVAldeia.br@SD" group-title="Brasil",TV Aldeia
 https://vedderpt.github.io/canais-tv/c/tv-aldeia.m3u8
 #EXTINF:-1 tvg-chno="265" tvg-logo="https://i.imgur.com/wM9xXhc.png" tvg-id="TVAlternativa.br@SD" group-title="Brasil",TV Alternativa
@@ -228,90 +228,86 @@ https://vedderpt.github.io/canais-tv/c/tv-arapuan.m3u8
 #EXTINF:-1 tvg-chno="267" tvg-logo="https://i.imgur.com/sJOrvHg.png" tvg-id="TVBahia.br@HD" group-title="Brasil",TV Bahia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 https://vedderpt.github.io/canais-tv/c/tv-bahia.m3u8
-#EXTINF:-1 tvg-chno="268" tvg-logo="https://i.imgur.com/noqGfuy.png" tvg-id="TVBrasilOeste.br@SD" group-title="Brasil",TV Brasil Oeste
-https://vedderpt.github.io/canais-tv/c/tv-brasil-oeste.m3u8
-#EXTINF:-1 tvg-chno="269" tvg-logo="https://i.imgur.com/J2EAZPS.png" tvg-id="TVBrusque.br@SD" group-title="Brasil",TV Brusque
+#EXTINF:-1 tvg-chno="268" tvg-logo="https://i.imgur.com/J2EAZPS.png" tvg-id="TVBrusque.br@SD" group-title="Brasil",TV Brusque
 https://vedderpt.github.io/canais-tv/c/tv-brusque.m3u8
-#EXTINF:-1 tvg-chno="270" tvg-logo="https://i.imgur.com/naVyW1Z.png" tvg-id="TVCaravelas.br@SD" group-title="Brasil",TV Caravelas
+#EXTINF:-1 tvg-chno="269" tvg-logo="https://i.imgur.com/naVyW1Z.png" tvg-id="TVCaravelas.br@SD" group-title="Brasil",TV Caravelas
 https://vedderpt.github.io/canais-tv/c/tv-caravelas.m3u8
-#EXTINF:-1 tvg-chno="271" tvg-logo="https://i.imgur.com/e67h04h.png" tvg-id="TVCidadeVerdeCuiaba.br@SD" group-title="Brasil",TV Cidade Verde Cuiaba
+#EXTINF:-1 tvg-chno="270" tvg-logo="https://i.imgur.com/e67h04h.png" tvg-id="TVCidadeVerdeCuiaba.br@SD" group-title="Brasil",TV Cidade Verde Cuiaba
 #EXTVLCOPT:http-referrer=https://www.tvcidadeverde.com.br
 https://vedderpt.github.io/canais-tv/c/tv-cidade-verde-cuiaba.m3u8
-#EXTINF:-1 tvg-chno="272" tvg-logo="https://i.imgur.com/CpXjcyE.png" tvg-id="TVClube.br@SD" group-title="Brasil",TV Clube
+#EXTINF:-1 tvg-chno="271" tvg-logo="https://i.imgur.com/CpXjcyE.png" tvg-id="TVClube.br@SD" group-title="Brasil",TV Clube
 https://vedderpt.github.io/canais-tv/c/tv-clube.m3u8
-#EXTINF:-1 tvg-chno="273" tvg-logo="https://i.imgur.com/JdCKNZ4.png" tvg-id="TVCuruca.br@SD" group-title="Brasil",TV Curuça
+#EXTINF:-1 tvg-chno="272" tvg-logo="https://i.imgur.com/JdCKNZ4.png" tvg-id="TVCuruca.br@SD" group-title="Brasil",TV Curuça
 https://vedderpt.github.io/canais-tv/c/tv-curuca.m3u8
-#EXTINF:-1 tvg-chno="274" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-id="TVCamara.br@SD" group-title="Brasil",TV Câmara
+#EXTINF:-1 tvg-chno="273" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-id="TVCamara.br@SD" group-title="Brasil",TV Câmara
 https://vedderpt.github.io/canais-tv/c/tv-camara.m3u8
-#EXTINF:-1 tvg-chno="275" tvg-logo="https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png" tvg-id="TVDifusao.br@SD" group-title="Brasil",TV Difusao
+#EXTINF:-1 tvg-chno="274" tvg-logo="https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png" tvg-id="TVDifusao.br@SD" group-title="Brasil",TV Difusao
 https://vedderpt.github.io/canais-tv/c/tv-difusao.m3u8
-#EXTINF:-1 tvg-chno="276" tvg-id="TV.Gazeta.br" tvg-logo="https://i.imgur.com/0sksWse.png" group-title="Brasil",TV Gazeta
+#EXTINF:-1 tvg-chno="275" tvg-id="TV.Gazeta.br" tvg-logo="https://i.imgur.com/0sksWse.png" group-title="Brasil",TV Gazeta
 https://vedderpt.github.io/canais-tv/c/tv-gazeta.m3u8
-#EXTINF:-1 tvg-chno="277" tvg-logo="https://i.imgur.com/eDNzwK0.png" tvg-id="TVGuarapari.br@SD" group-title="Brasil",TV Guarapari
+#EXTINF:-1 tvg-chno="276" tvg-logo="https://i.imgur.com/eDNzwK0.png" tvg-id="TVGuarapari.br@SD" group-title="Brasil",TV Guarapari
 #EXTVLCOPT:http-referrer=https://tvguarapari.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://vedderpt.github.io/canais-tv/c/tv-guarapari.m3u8
-#EXTINF:-1 tvg-chno="278" tvg-logo="https://i.imgur.com/8PErNBT.png" tvg-id="TVGuara.br@SD" group-title="Brasil",TV Guará
+#EXTINF:-1 tvg-chno="277" tvg-logo="https://i.imgur.com/8PErNBT.png" tvg-id="TVGuara.br@SD" group-title="Brasil",TV Guará
 https://vedderpt.github.io/canais-tv/c/tv-guara.m3u8
-#EXTINF:-1 tvg-chno="279" tvg-id="TV.Justiça.br" tvg-logo="https://i.imgur.com/rOQKiMO.png" group-title="Brasil",TV Justica
+#EXTINF:-1 tvg-chno="278" tvg-id="TV.Justiça.br" tvg-logo="https://i.imgur.com/rOQKiMO.png" group-title="Brasil",TV Justica
 https://vedderpt.github.io/canais-tv/c/tv-justica.m3u8
-#EXTINF:-1 tvg-chno="280" tvg-logo="https://i.imgur.com/lgCRX7q.png" tvg-id="TVMaisMarica.br@SD" group-title="Brasil",TV Mais Maricá
+#EXTINF:-1 tvg-chno="279" tvg-logo="https://i.imgur.com/lgCRX7q.png" tvg-id="TVMaisMarica.br@SD" group-title="Brasil",TV Mais Maricá
 https://vedderpt.github.io/canais-tv/c/tv-mais-marica.m3u8
-#EXTINF:-1 tvg-chno="281" tvg-logo="https://i.imgur.com/9d9vBN7.png" tvg-id="TVMarajoara.br@SD" group-title="Brasil",TV Marajoara
+#EXTINF:-1 tvg-chno="280" tvg-logo="https://i.imgur.com/9d9vBN7.png" tvg-id="TVMarajoara.br@SD" group-title="Brasil",TV Marajoara
 https://vedderpt.github.io/canais-tv/c/tv-marajoara.m3u8
-#EXTINF:-1 tvg-chno="282" tvg-logo="https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg" tvg-id="TVMegaBrejo.br@HD" group-title="Brasil",TV Mega Brejo
+#EXTINF:-1 tvg-chno="281" tvg-logo="https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg" tvg-id="TVMegaBrejo.br@HD" group-title="Brasil",TV Mega Brejo
 https://vedderpt.github.io/canais-tv/c/tv-mega-brejo.m3u8
-#EXTINF:-1 tvg-chno="283" tvg-logo="https://i.imgur.com/bJyjLpg.png" tvg-id="TVMetropole.br@SD" group-title="Brasil",TV Metropole
+#EXTINF:-1 tvg-chno="282" tvg-logo="https://i.imgur.com/bJyjLpg.png" tvg-id="TVMetropole.br@SD" group-title="Brasil",TV Metropole
 https://vedderpt.github.io/canais-tv/c/tv-metropole.m3u8
-#EXTINF:-1 tvg-chno="284" tvg-logo="https://i.imgur.com/I6pKoBd.png" tvg-id="TVParanaTurismo.br@SD" group-title="Brasil",TV Paraná Turismo
+#EXTINF:-1 tvg-chno="283" tvg-logo="https://i.imgur.com/I6pKoBd.png" tvg-id="TVParanaTurismo.br@SD" group-title="Brasil",TV Paraná Turismo
 https://vedderpt.github.io/canais-tv/c/tv-parana-turismo.m3u8
-#EXTINF:-1 tvg-chno="285" tvg-logo="https://i.imgur.com/QFE6TiV.png" tvg-id="TVPassoFundo.br@SD" group-title="Brasil",TV Passo Fundo
+#EXTINF:-1 tvg-chno="284" tvg-logo="https://i.imgur.com/QFE6TiV.png" tvg-id="TVPassoFundo.br@SD" group-title="Brasil",TV Passo Fundo
 https://vedderpt.github.io/canais-tv/c/tv-passo-fundo.m3u8
-#EXTINF:-1 tvg-chno="286" tvg-logo="https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png" tvg-id="TVPetropolis.br@SD" group-title="Brasil",TV Petropolis
+#EXTINF:-1 tvg-chno="285" tvg-logo="https://web2.petropolis.rj.gov.br/imc/film-commission/uploads/profissional/perfil/785b645d9c574b4d88504a85dbd6ef37.png" tvg-id="TVPetropolis.br@SD" group-title="Brasil",TV Petropolis
 https://vedderpt.github.io/canais-tv/c/tv-petropolis.m3u8
-#EXTINF:-1 tvg-chno="287" tvg-id="TV.Senado.br" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="Brasil",TV Senado
+#EXTINF:-1 tvg-chno="286" tvg-id="TV.Senado.br" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="Brasil",TV Senado
 https://vedderpt.github.io/canais-tv/c/tv-senado.m3u8
-#EXTINF:-1 tvg-chno="288" tvg-logo="https://i.imgur.com/Ff5mj0o.png" tvg-id="TVSeries.br@SD" group-title="Brasil",TV Series 1 As Panteras
+#EXTINF:-1 tvg-chno="287" tvg-logo="https://i.imgur.com/Ff5mj0o.png" tvg-id="TVSeries.br@SD" group-title="Brasil",TV Series 1 As Panteras
 https://vedderpt.github.io/canais-tv/c/tv-series-1-as-panteras.m3u8
-#EXTINF:-1 tvg-chno="289" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" tvg-id="TVShowFortaleza.br@SD" group-title="Brasil",TV Show Fortaleza
+#EXTINF:-1 tvg-chno="288" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" tvg-id="TVShowFortaleza.br@SD" group-title="Brasil",TV Show Fortaleza
 https://vedderpt.github.io/canais-tv/c/tv-show-fortaleza.m3u8
-#EXTINF:-1 tvg-chno="290" tvg-logo="https://i.imgur.com/t5oUK3C.png" tvg-id="TVSimSaoMateus.br@SD" group-title="Brasil",TV Sim São Mateus
+#EXTINF:-1 tvg-chno="289" tvg-logo="https://i.imgur.com/t5oUK3C.png" tvg-id="TVSimSaoMateus.br@SD" group-title="Brasil",TV Sim São Mateus
 https://vedderpt.github.io/canais-tv/c/tv-sim-sao-mateus.m3u8
-#EXTINF:-1 tvg-chno="291" tvg-logo="https://i.imgur.com/qM6nMWm.png" tvg-id="TVSulBahia.br@SD" group-title="Brasil",TV Sul Bahia
+#EXTINF:-1 tvg-chno="290" tvg-logo="https://i.imgur.com/qM6nMWm.png" tvg-id="TVSulBahia.br@SD" group-title="Brasil",TV Sul Bahia
 https://vedderpt.github.io/canais-tv/c/tv-sul-bahia.m3u8
-#EXTINF:-1 tvg-chno="292" tvg-logo="https://i.imgur.com/f34CQIG.png" tvg-id="TVSaoRaimundo.br@SD" group-title="Brasil",TV São Raimundo
+#EXTINF:-1 tvg-chno="291" tvg-logo="https://i.imgur.com/f34CQIG.png" tvg-id="TVSaoRaimundo.br@SD" group-title="Brasil",TV São Raimundo
 https://vedderpt.github.io/canais-tv/c/tv-sao-raimundo.m3u8
-#EXTINF:-1 tvg-chno="293" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" tvg-id="TVUFOP.br@HD" group-title="Brasil",TV UFOP
+#EXTINF:-1 tvg-chno="292" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" tvg-id="TVUFOP.br@HD" group-title="Brasil",TV UFOP
 https://vedderpt.github.io/canais-tv/c/tv-ufop.m3u8
-#EXTINF:-1 tvg-chno="294" tvg-logo="https://i.imgur.com/Z1uWe7g.png" tvg-id="TVVilaReal.br@SD" group-title="Brasil",TV Vila Real
+#EXTINF:-1 tvg-chno="293" tvg-logo="https://i.imgur.com/Z1uWe7g.png" tvg-id="TVVilaReal.br@SD" group-title="Brasil",TV Vila Real
 https://vedderpt.github.io/canais-tv/c/tv-vila-real.m3u8
-#EXTINF:-1 tvg-chno="295" tvg-logo="https://i.imgur.com/TZF55f9.png" tvg-id="TVVicosa.br@SD" group-title="Brasil",TV Viçosa
+#EXTINF:-1 tvg-chno="294" tvg-logo="https://i.imgur.com/TZF55f9.png" tvg-id="TVVicosa.br@SD" group-title="Brasil",TV Viçosa
 https://vedderpt.github.io/canais-tv/c/tv-vicosa.m3u8
-#EXTINF:-1 tvg-chno="296" tvg-logo="https://i.imgur.com/jCGrjf5.png" tvg-id="TVZoom.br@SD" group-title="Brasil",TV Zoom
+#EXTINF:-1 tvg-chno="295" tvg-logo="https://i.imgur.com/jCGrjf5.png" tvg-id="TVZoom.br@SD" group-title="Brasil",TV Zoom
 https://vedderpt.github.io/canais-tv/c/tv-zoom.m3u8
-#EXTINF:-1 tvg-chno="297" tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" tvg-id="TVPlusPet.br@SD" group-title="Brasil",TV+Pet
+#EXTINF:-1 tvg-chno="296" tvg-logo="https://www.tvmaispet.com.br/images/tvpet-logo.png" tvg-id="TVPlusPet.br@SD" group-title="Brasil",TV+Pet
 https://vedderpt.github.io/canais-tv/c/tv-pet.m3u8
-#EXTINF:-1 tvg-chno="298" tvg-logo="https://i.imgur.com/uxefHY3.png" tvg-id="TVComunitaria.br@SD" group-title="Brasil",TVCOM DF
+#EXTINF:-1 tvg-chno="297" tvg-logo="https://i.imgur.com/uxefHY3.png" tvg-id="TVComunitaria.br@SD" group-title="Brasil",TVCOM DF
 https://vedderpt.github.io/canais-tv/c/tvcom-df.m3u8
-#EXTINF:-1 tvg-chno="299" tvg-logo="https://i.imgur.com/IE7IZzi.png" tvg-id="TVCOMMaceio.br@SD" group-title="Brasil",TVCOM Maceió
+#EXTINF:-1 tvg-chno="298" tvg-logo="https://i.imgur.com/IE7IZzi.png" tvg-id="TVCOMMaceio.br@SD" group-title="Brasil",TVCOM Maceió
 https://vedderpt.github.io/canais-tv/c/tvcom-maceio.m3u8
-#EXTINF:-1 tvg-chno="300" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png" tvg-id="TVEBahia.br@SD" group-title="Brasil",TVE RS
-https://vedderpt.github.io/canais-tv/c/tve-rs.m3u8
-#EXTINF:-1 tvg-chno="301" tvg-logo="https://i.imgur.com/XeqcwKe.png" tvg-id="TVitape.br@SD" group-title="Brasil",TVitapé
+#EXTINF:-1 tvg-chno="299" tvg-logo="https://i.imgur.com/XeqcwKe.png" tvg-id="TVitape.br@SD" group-title="Brasil",TVitapé
 https://vedderpt.github.io/canais-tv/c/tvitape.m3u8
-#EXTINF:-1 tvg-chno="302" tvg-logo="https://latinasat.com.br/logo.png" tvg-id="TVLatinaSat.br@HD" group-title="Brasil",TVLatinaSat
+#EXTINF:-1 tvg-chno="300" tvg-logo="https://latinasat.com.br/logo.png" tvg-id="TVLatinaSat.br@HD" group-title="Brasil",TVLatinaSat
 https://vedderpt.github.io/canais-tv/c/tvlatinasat.m3u8
-#EXTINF:-1 tvg-chno="303" tvg-logo="https://i.imgur.com/zoHBxn1.png" tvg-id="TVNBN.br@SD" group-title="Brasil",TVNBN
+#EXTINF:-1 tvg-chno="301" tvg-logo="https://i.imgur.com/zoHBxn1.png" tvg-id="TVNBN.br@SD" group-title="Brasil",TVNBN
 https://vedderpt.github.io/canais-tv/c/tvnbn.m3u8
-#EXTINF:-1 tvg-chno="304" tvg-logo="https://i.imgur.com/vstHOYx.png" tvg-id="TVideoNews.br@SD" group-title="Brasil",TVídeoNews
+#EXTINF:-1 tvg-chno="302" tvg-logo="https://i.imgur.com/vstHOYx.png" tvg-id="TVideoNews.br@SD" group-title="Brasil",TVídeoNews
 https://vedderpt.github.io/canais-tv/c/tvideonews.m3u8
-#EXTINF:-1 tvg-chno="305" tvg-logo="https://i.imgur.com/m0RVb79.png" tvg-id="UMATV.br@HD" group-title="Brasil",UMA TV
+#EXTINF:-1 tvg-chno="303" tvg-logo="https://i.imgur.com/m0RVb79.png" tvg-id="UMATV.br@HD" group-title="Brasil",UMA TV
 https://vedderpt.github.io/canais-tv/c/uma-tv.m3u8
-#EXTINF:-1 tvg-chno="306" tvg-logo="https://i.imgur.com/N0TvAFz.png" tvg-id="UnisulTV.br@SD" group-title="Brasil",UNISUL TV
+#EXTINF:-1 tvg-chno="304" tvg-logo="https://i.imgur.com/N0TvAFz.png" tvg-id="UnisulTV.br@SD" group-title="Brasil",UNISUL TV
 https://vedderpt.github.io/canais-tv/c/unisul-tv.m3u8
-#EXTINF:-1 tvg-chno="307" tvg-logo="https://i.imgur.com/n0pxHo4.png" tvg-id="VEJAPlusTV.br@HD" group-title="Brasil",VEJA+ TV
+#EXTINF:-1 tvg-chno="305" tvg-logo="https://i.imgur.com/n0pxHo4.png" tvg-id="VEJAPlusTV.br@HD" group-title="Brasil",VEJA+ TV
 https://vedderpt.github.io/canais-tv/c/veja-tv.m3u8
-#EXTINF:-1 tvg-chno="308" tvg-id="Woohoo.br" tvg-logo="https://i.imgur.com/me622pa.png" group-title="Brasil",WooHoo
+#EXTINF:-1 tvg-chno="306" tvg-id="Woohoo.br" tvg-logo="https://i.imgur.com/me622pa.png" group-title="Brasil",WooHoo
 https://vedderpt.github.io/canais-tv/c/woohoo.m3u8
 #EXTINF:-1 tvg-chno="500" tvg-logo="https://i.imgur.com/49ZENis.png" tvg-id="3CatPlatsbruts.es@SD" group-title="Filmes",3Cat Plats bruts
 https://vedderpt.github.io/canais-tv/c/3cat-plats-bruts.m3u8
