@@ -15,7 +15,6 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
-Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
@@ -68,6 +67,7 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
+SBT Interior
 SBT Nacional
 SBT News
 SBT Nova Mutum
@@ -113,7 +113,6 @@ TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
-TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
