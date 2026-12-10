@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=1828689,CODECS="avc1.42c028,mp4a.40.2",RESOLUTION=1920x1080
-http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/chunklist_w2088353932.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1829290,CODECS="avc1.42c028,mp4a.40.2",RESOLUTION=1920x1080
+http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/chunklist_w142268548.m3u8

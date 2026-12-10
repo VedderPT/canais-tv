@@ -15,6 +15,7 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
+Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
@@ -23,7 +24,6 @@ Adesso TV
 Amazon Sat
 Araruna TV
 Aratu On
-Canal 25 Jundiaí
 Canal 38
 Canal Educação
 Canal FDR
@@ -67,8 +67,6 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
-SBT Interior
-SBT Nacional
 SBT News
 SBT Nova Mutum
 Slime
@@ -80,10 +78,7 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Arapuan
 TV Bahia
-TV Brasil Oeste
-TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
@@ -103,7 +98,6 @@ TV Petropolis
 TV Series 1 As Panteras
 TV Show Fortaleza
 TV Sim São Mateus
-TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
@@ -113,6 +107,7 @@ TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
+TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
