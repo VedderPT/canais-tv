@@ -1,8 +1,8 @@
 novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
-antigo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
+novo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-novo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+antigo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
 antigo	sic-noticias	https://sicnot.live.impresa.pt/sicnot.m3u8
 novo	cnn-portugal	https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 novo	artv-canal-parlamento	https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
@@ -12,7 +12,7 @@ antigo	rtp-memoria	https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/p
 novo	rtp-acores	https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
 novo	rtp-madeira	https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
 novo	porto-canal	https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
-novo	rtp-africa	https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
+antigo	rtp-africa	https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
 novo	rtp-mundo	https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
 novo	on-fm	https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 novo	rfptv	https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
@@ -25,7 +25,6 @@ novo	reino-infantil	https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinf
 novo	televisao-academica	https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
 novo	tv-cidade	https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 novo	maisum	https://stream.ichibansys.com:3230/hybrid/play.m3u8
-novo	1001-noites	https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8
 novo	adesso-tv	https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 novo	amazon-sat	https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 novo	araruna-tv	https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
@@ -45,7 +44,6 @@ novo	chroma-tv	https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 novo	cindie-tv	https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 direto	cinturao-verde	https://play.redecinturaoverde.com.br/playlist.m3u8
 novo	classique-tv	https://stmv1.srvif.com/classique/classique/playlist.m3u8
-novo	cnn-brasil	https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 novo	com-brasil	https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
 novo	conecta-mais-tv	https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
 novo	conectv-brasil	https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
@@ -77,6 +75,7 @@ novo	rede-sptv	https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 novo	rede-tv	http://170.83.16.50/REDE_TV/index.m3u8
 novo	rede-tv-mais	https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 novo	redetv-parana	https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+novo	sbt-nacional	https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 novo	sbt-news	https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 novo	sbt-nova-mutum	https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 direto	slime	https://slime.x1co.com.br/hls/stream.m3u8
@@ -85,6 +84,7 @@ novo	stz-tv	https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist
 novo	times-brasil	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 novo	tooncast-brasil	https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 novo	tv-a-critica	https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
+novo	tv-a-folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 novo	tv-aldeia	https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 novo	tv-alternativa	https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 novo	tv-bahia	http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
@@ -116,6 +116,7 @@ novo	tv-sul-bahia	https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 novo	tv-sao-raimundo	https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 novo	tv-ufop	https://app.tvufop.com.br/hls/tvufop.m3u8
 novo	tv-vila-real	https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+novo	tv-vicosa	http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 novo	tv-zoom	https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 novo	tv-pet	https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 novo	tvcom-df	https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
