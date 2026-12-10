@@ -2,8 +2,8 @@
 #EXT-X-VERSION:6
 
 #EXT-X-STREAM-INF:BANDWIDTH=623100,AVERAGE-BANDWIDTH=623100,CODECS="avc1.42e00d,mp4a.40.2",PROGRAM-ID=1,RESOLUTION=320x180,FRAME-RATE=29.970
-https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/63d8e370-a3b0-449c-b838-8cb6df344ab8:CHS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
+https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/c2d9ae37-6a87-49f0-837e-e18bf951f481:DLS/variant/38cbb5fdcb3f7656595f37d8ed4a031d/bandwidth/623100.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=1311756,AVERAGE-BANDWIDTH=1311756,CODECS="avc1.42e01e,mp4a.40.2",PROGRAM-ID=1,RESOLUTION=640x360,FRAME-RATE=29.970
-https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/63d8e370-a3b0-449c-b838-8cb6df344ab8:CHS/variant/34f4a658cabf6a860a662eeca0fea4ce/bandwidth/1311756.m3u8
+https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/c2d9ae37-6a87-49f0-837e-e18bf951f481:DLS/variant/34f4a658cabf6a860a662eeca0fea4ce/bandwidth/1311756.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=3126348,AVERAGE-BANDWIDTH=3126348,CODECS="avc1.42e01f,mp4a.40.2",PROGRAM-ID=1,RESOLUTION=1280x720,FRAME-RATE=29.970
-https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/63d8e370-a3b0-449c-b838-8cb6df344ab8:CHS/variant/c99d2ab0d64c3b2c5e12915279ff25a7/bandwidth/3126348.m3u8
+https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/c2d9ae37-6a87-49f0-837e-e18bf951f481:DLS/variant/c99d2ab0d64c3b2c5e12915279ff25a7/bandwidth/3126348.m3u8

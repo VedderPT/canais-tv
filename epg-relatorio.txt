@@ -45,7 +45,6 @@ Conexão TV
 Cultura Fast
 Demais TV
 DumDum
-ElyTV
 EUTV
 Fala Litoral
 ISTV
@@ -75,10 +74,11 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
-TV A Folha
 TV Aldeia
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
+TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
@@ -98,10 +98,10 @@ TV Petropolis
 TV Series 1 As Panteras
 TV Show Fortaleza
 TV Sim São Mateus
+TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
-TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
