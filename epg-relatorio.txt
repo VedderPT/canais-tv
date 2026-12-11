@@ -28,7 +28,6 @@ Canal Educação
 Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
-Canal Sete
 Canal UOL
 Catve FM
 Catve Master TV
@@ -43,6 +42,7 @@ Conexão TV
 Cultura Fast
 Demais TV
 DumDum
+ElyTV
 EUTV
 Fala Litoral
 ISTV
@@ -56,6 +56,7 @@ NTV
 O Dia TV
 Petlovers TV
 Plena TV
+RBATV
 RecordTV Interior SP
 Rede Meio Norte
 Rede Minas
@@ -63,6 +64,7 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
+SBT Interior
 SBT Nacional
 SBT News
 SBT Nova Mutum
@@ -72,10 +74,12 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
+TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
-TV Bahia
+TV Brasil Oeste
+TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
@@ -84,11 +88,9 @@ TV Câmara
 TV Difusao
 TV Guarapari
 TV Guará
-TV Litoral RN
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
@@ -99,9 +101,7 @@ TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
-TV Viçosa
 TV Zoom
-TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
