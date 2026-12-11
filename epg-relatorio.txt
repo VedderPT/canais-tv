@@ -15,6 +15,8 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
+Reino Infantil
+Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
@@ -54,7 +56,6 @@ NTV
 O Dia TV
 Petlovers TV
 Plena TV
-RBATV
 RecordTV Interior SP
 Rede Meio Norte
 Rede Minas
@@ -62,7 +63,7 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
-SBT Interior
+SBT Nacional
 SBT News
 SBT Nova Mutum
 Slime
@@ -71,12 +72,10 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
-TV A Folha
 TV Aldeia
 TV Alternativa
+TV Arapuan
 TV Bahia
-TV Brasil Oeste
-TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
@@ -125,6 +124,7 @@ TVS Classic Movies
 TVS Drive In Movie
 TVS Film Noir Network
 TVS Hollywood History
+TVS Mainstreet
 TVS Nostalgia
 TVS Nostalgia Movies
 TVS Pet Parade Network
