@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:6
-#EXT-X-STREAM-INF:BANDWIDTH=2488963,CODECS="avc1.42c01f,mp4a.40.2",RESOLUTION=1280x720
-https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/chunklist_w1856552140.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1860364,CODECS="avc1.42c01f,mp4a.40.2",RESOLUTION=1280x720
+https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/chunklist_w1677956954.m3u8

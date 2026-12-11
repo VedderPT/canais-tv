@@ -50,33 +50,33 @@ https://vedderpt.github.io/canais-tv/c/rfptv.m3u8
 https://vedderpt.github.io/canais-tv/c/radio-sines.m3u8
 #EXTINF:-1 tvg-chno="33" tvg-id="V+TVI.pt" tvg-logo="https://i.imgur.com/HHHCHCT.png" group-title="Portugal - Outros",V+ TVI
 https://vedderpt.github.io/canais-tv/c/v-tvi.m3u8
-#EXTINF:-1 tvg-chno="60" radio="true" group-title="Rádios",Antena 1
+#EXTINF:-1 tvg-chno="60" radio="true" tvg-logo="https://www.celsoazevedo.com/files/2022/antena-1.png" group-title="Rádios",Antena 1
 https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
-#EXTINF:-1 tvg-chno="61" radio="true" group-title="Rádios",Antena 2
+#EXTINF:-1 tvg-chno="61" radio="true" tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-jazzin.png" group-title="Rádios",Antena 2
 https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8
-#EXTINF:-1 tvg-chno="62" radio="true" group-title="Rádios",Antena 3
+#EXTINF:-1 tvg-chno="62" radio="true" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/1-143718101410.png?q=10&v=3&w=275" group-title="Rádios",Antena 3
 https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8
-#EXTINF:-1 tvg-chno="63" radio="true" group-title="Rádios",RDP África
+#EXTINF:-1 tvg-chno="63" radio="true" tvg-logo="https://www.celsoazevedo.com/files/2022/11/rdp-africa.jpg" group-title="Rádios",RDP África
 https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
-#EXTINF:-1 tvg-chno="64" radio="true" group-title="Rádios",Rádio Comercial
+#EXTINF:-1 tvg-chno="64" radio="true" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/drkZNBUn6W.png" group-title="Rádios",Rádio Comercial
 https://stream-icy.bauermedia.pt/comercial.aac
-#EXTINF:-1 tvg-chno="65" radio="true" group-title="Rádios",RFM
+#EXTINF:-1 tvg-chno="65" radio="true" tvg-logo="https://rfmsite-images.azureedge.net/icons/touch-icon-iphone-retina.png" group-title="Rádios",RFM
 https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC.aac
-#EXTINF:-1 tvg-chno="66" radio="true" group-title="Rádios",Renascença
+#EXTINF:-1 tvg-chno="66" radio="true" tvg-logo="https://ui-avatars.com/api/?name=Renascenca+Elvas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",Renascença
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCAAAC_SC
-#EXTINF:-1 tvg-chno="67" radio="true" group-title="Rádios",M80
+#EXTINF:-1 tvg-chno="67" radio="true" tvg-logo="http://webradiodirectory.com/wp-content/uploads/2021/01/f506762ed247f010c6c41c494c279e57.jpg" group-title="Rádios",M80
 https://stream-icy.bauermedia.pt/m80nacional.aac
-#EXTINF:-1 tvg-chno="68" radio="true" group-title="Rádios",Cidade FM
+#EXTINF:-1 tvg-chno="68" radio="true" tvg-logo="https://cidade.fm/favicon.ico" group-title="Rádios",Cidade FM
 https://stream-icy.bauermedia.pt/cidade.mp3
-#EXTINF:-1 tvg-chno="69" radio="true" group-title="Rádios",Smooth FM
+#EXTINF:-1 tvg-chno="69" radio="true" tvg-logo="https://smoothfm.pt/favicon.ico" group-title="Rádios",Smooth FM
 https://stream-icy.bauermedia.pt/smooth.aac
-#EXTINF:-1 tvg-chno="70" radio="true" group-title="Rádios",Mega Hits
+#EXTINF:-1 tvg-chno="70" radio="true" tvg-logo="http://cdn-radiotime-logos.tunein.com/s6745q.png" group-title="Rádios",Mega Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITSAAC.aac
-#EXTINF:-1 tvg-chno="71" radio="true" group-title="Rádios",TSF
+#EXTINF:-1 tvg-chno="71" radio="true" tvg-logo="https://ui-avatars.com/api/?name=TSF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",TSF
 https://tsfdirecto.tsf.pt/tsfdirecto.mp3
 #EXTINF:-1 tvg-chno="72" radio="true" group-title="Rádios",Observador
 https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADORAAC.aac
-#EXTINF:-1 tvg-chno="73" radio="true" group-title="Rádios",Rádio Amália
+#EXTINF:-1 tvg-chno="73" radio="true" tvg-logo="http://cdn-radiotime-logos.tunein.com/s113888q.png" group-title="Rádios",Rádio Amália
 https://audio.serv.pt/8020/stream.mp3
 #EXTINF:-1 tvg-chno="100" tvg-logo="https://i.imgur.com/fBeaJoS.png" tvg-id="MuzangalaTV.ao@SD" group-title="Angola",Muzangala TV
 https://vedderpt.github.io/canais-tv/c/muzangala-tv.m3u8
@@ -85,10 +85,6 @@ https://vedderpt.github.io/canais-tv/c/tv-zimbo.m3u8
 #EXTINF:-1 tvg-chno="110" tvg-logo="https://i.imgur.com/1V6VENw.png" tvg-id="EcoTV.mz@SD" group-title="Moçambique",EcoTV
 #EXTVLCOPT:http-referrer=https://site.ecotv.co.mz/ecotv-mocambique-online
 https://vedderpt.github.io/canais-tv/c/ecotv.m3u8
-#EXTINF:-1 tvg-chno="111" tvg-logo="https://i.imgur.com/oAygpDw.png" tvg-id="ReinoInfantil.mz@SD" group-title="Moçambique",Reino Infantil
-https://vedderpt.github.io/canais-tv/c/reino-infantil.m3u8
-#EXTINF:-1 tvg-chno="112" tvg-logo="https://i.imgur.com/YmxGoPW.png" tvg-id="TelevisaoAcademica.mz@SD" group-title="Moçambique",Televisao Academica
-https://vedderpt.github.io/canais-tv/c/televisao-academica.m3u8
 #EXTINF:-1 tvg-chno="120" tvg-logo="https://i.imgur.com/gmSu21X.jpg" tvg-id="TVCidade.cv@SD" group-title="Cabo Verde",TV Cidade
 https://vedderpt.github.io/canais-tv/c/tv-cidade.m3u8
 #EXTINF:-1 tvg-chno="200" tvg-logo="https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png" tvg-id="PlusMaisUm.br@HD" group-title="Brasil",+MaisUm
@@ -193,8 +189,8 @@ https://vedderpt.github.io/canais-tv/c/rede-tv.m3u8
 https://vedderpt.github.io/canais-tv/c/rede-tv-mais.m3u8
 #EXTINF:-1 tvg-chno="250" tvg-logo="https://i.imgur.com/D8R0Af4.png" tvg-id="RedeTVParana.br@SD" group-title="Brasil",RedeTV! Parana
 https://vedderpt.github.io/canais-tv/c/redetv-parana.m3u8
-#EXTINF:-1 tvg-chno="251" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-id="SBTNacional.br@SD" group-title="Brasil",SBT Nacional
-https://vedderpt.github.io/canais-tv/c/sbt-nacional.m3u8
+#EXTINF:-1 tvg-chno="251" tvg-logo="https://i.imgur.com/IkZfa4j.png" tvg-id="SBTInterior.br@SD" group-title="Brasil",SBT Interior
+https://vedderpt.github.io/canais-tv/c/sbt-interior.m3u8
 #EXTINF:-1 tvg-chno="252" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg" tvg-id="SBTNews.br@SD" group-title="Brasil",SBT News
 https://vedderpt.github.io/canais-tv/c/sbt-news.m3u8
 #EXTINF:-1 tvg-chno="253" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" tvg-id="SBTNovaMutum.br@SD" group-title="Brasil",SBT Nova Mutum
@@ -341,29 +337,27 @@ https://vedderpt.github.io/canais-tv/c/tvs-drive-in-movie.m3u8
 https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 #EXTINF:-1 tvg-chno="516" tvg-logo="https://i.imgur.com/QtQGyMS.png" tvg-id="TVSHollywoodHistory.us@SD" group-title="Filmes",TVS Hollywood History
 https://vedderpt.github.io/canais-tv/c/tvs-hollywood-history.m3u8
-#EXTINF:-1 tvg-chno="517" tvg-logo="https://i.imgur.com/N9nQpnP.png" tvg-id="TVSMainstreet.us@SD" group-title="Filmes",TVS Mainstreet
-https://vedderpt.github.io/canais-tv/c/tvs-mainstreet.m3u8
-#EXTINF:-1 tvg-chno="518" tvg-logo="https://i.imgur.com/q72FCCQ.png" tvg-id="TVSNostalgia.us@SD" group-title="Filmes",TVS Nostalgia
+#EXTINF:-1 tvg-chno="517" tvg-logo="https://i.imgur.com/q72FCCQ.png" tvg-id="TVSNostalgia.us@SD" group-title="Filmes",TVS Nostalgia
 https://vedderpt.github.io/canais-tv/c/tvs-nostalgia.m3u8
-#EXTINF:-1 tvg-chno="519" tvg-logo="https://i.imgur.com/w4fxiKi.png" tvg-id="TVSNostalgiaMovies.us@SD" group-title="Filmes",TVS Nostalgia Movies
+#EXTINF:-1 tvg-chno="518" tvg-logo="https://i.imgur.com/w4fxiKi.png" tvg-id="TVSNostalgiaMovies.us@SD" group-title="Filmes",TVS Nostalgia Movies
 https://vedderpt.github.io/canais-tv/c/tvs-nostalgia-movies.m3u8
-#EXTINF:-1 tvg-chno="520" tvg-logo="https://i.imgur.com/oGE1MOP.png" tvg-id="TVSPetParadeNetwork.us@SD" group-title="Filmes",TVS Pet Parade Network
+#EXTINF:-1 tvg-chno="519" tvg-logo="https://i.imgur.com/oGE1MOP.png" tvg-id="TVSPetParadeNetwork.us@SD" group-title="Filmes",TVS Pet Parade Network
 https://vedderpt.github.io/canais-tv/c/tvs-pet-parade-network.m3u8
-#EXTINF:-1 tvg-chno="521" tvg-logo="https://i.imgur.com/5ljQwx2.png" tvg-id="TVSQuizShowNetwork.us@SD" group-title="Filmes",TVS Quiz Show Network
+#EXTINF:-1 tvg-chno="520" tvg-logo="https://i.imgur.com/5ljQwx2.png" tvg-id="TVSQuizShowNetwork.us@SD" group-title="Filmes",TVS Quiz Show Network
 https://vedderpt.github.io/canais-tv/c/tvs-quiz-show-network.m3u8
-#EXTINF:-1 tvg-chno="522" tvg-logo="https://i.imgur.com/WsaVAhx.png" tvg-id="TVSTalkNetwork.us@SD" group-title="Filmes",TVS Talk Network
+#EXTINF:-1 tvg-chno="521" tvg-logo="https://i.imgur.com/WsaVAhx.png" tvg-id="TVSTalkNetwork.us@SD" group-title="Filmes",TVS Talk Network
 https://vedderpt.github.io/canais-tv/c/tvs-talk-network.m3u8
-#EXTINF:-1 tvg-chno="523" tvg-logo="https://i.imgur.com/JlFwnDD.png" tvg-id="TVSTallyHo.us@SD" group-title="Filmes",TVS Tally Ho
+#EXTINF:-1 tvg-chno="522" tvg-logo="https://i.imgur.com/JlFwnDD.png" tvg-id="TVSTallyHo.us@SD" group-title="Filmes",TVS Tally Ho
 https://vedderpt.github.io/canais-tv/c/tvs-tally-ho.m3u8
-#EXTINF:-1 tvg-chno="524" tvg-logo="https://i.imgur.com/3GTIs4j.png" tvg-id="TVSTavern.us@SD" group-title="Filmes",TVS Tavern
+#EXTINF:-1 tvg-chno="523" tvg-logo="https://i.imgur.com/3GTIs4j.png" tvg-id="TVSTavern.us@SD" group-title="Filmes",TVS Tavern
 https://vedderpt.github.io/canais-tv/c/tvs-tavern.m3u8
-#EXTINF:-1 tvg-chno="525" tvg-logo="https://i.imgur.com/dwr98qb.png" tvg-id="TVSWesternMovie.us@SD" group-title="Filmes",TVS Western Movie
+#EXTINF:-1 tvg-chno="524" tvg-logo="https://i.imgur.com/dwr98qb.png" tvg-id="TVSWesternMovie.us@SD" group-title="Filmes",TVS Western Movie
 https://vedderpt.github.io/canais-tv/c/tvs-western-movie.m3u8
-#EXTINF:-1 tvg-chno="526" tvg-id="plex.tv.Watch.it.SCREAM.plex" tvg-logo="https://i.imgur.com/bz3Caum.png" group-title="Filmes",Watch it Scream!
+#EXTINF:-1 tvg-chno="525" tvg-id="plex.tv.Watch.it.SCREAM.plex" tvg-logo="https://i.imgur.com/bz3Caum.png" group-title="Filmes",Watch it Scream!
 https://vedderpt.github.io/canais-tv/c/watch-it-scream.m3u8
-#EXTINF:-1 tvg-chno="527" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/MovieSphere_Gold_2025_logo.svg/500px-MovieSphere_Gold_2025_logo.svg.png" tvg-id="MovieSphereGold.us@WFXT" group-title="Filmes",WFXT-DT2
+#EXTINF:-1 tvg-chno="526" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/MovieSphere_Gold_2025_logo.svg/500px-MovieSphere_Gold_2025_logo.svg.png" tvg-id="MovieSphereGold.us@WFXT" group-title="Filmes",WFXT-DT2
 https://vedderpt.github.io/canais-tv/c/wfxt-dt2.m3u8
-#EXTINF:-1 tvg-chno="528" tvg-id="plex.tv.Wu.Tang.Collection.plex" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="Filmes",Wu Tang Collection
+#EXTINF:-1 tvg-chno="527" tvg-id="plex.tv.Wu.Tang.Collection.plex" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="Filmes",Wu Tang Collection
 https://vedderpt.github.io/canais-tv/c/wu-tang-collection.m3u8
 #EXTINF:-1 tvg-chno="560" tvg-logo="https://i.imgur.com/uJC8rXr.png" tvg-id="SonyOneBlacklist.fr@HD" group-title="Séries",Sony One Blacklist
 https://vedderpt.github.io/canais-tv/c/sony-one-blacklist.m3u8

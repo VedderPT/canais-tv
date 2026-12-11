@@ -15,8 +15,6 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
-Reino Infantil
-Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
@@ -64,7 +62,7 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
-SBT Nacional
+SBT Interior
 SBT News
 SBT Nova Mutum
 Slime
@@ -127,7 +125,6 @@ TVS Classic Movies
 TVS Drive In Movie
 TVS Film Noir Network
 TVS Hollywood History
-TVS Mainstreet
 TVS Nostalgia
 TVS Nostalgia Movies
 TVS Pet Parade Network
