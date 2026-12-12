@@ -16,6 +16,7 @@ Rádio Sines
 Muzangala TV
 EcoTV
 Reino Infantil
+Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
@@ -64,7 +65,6 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
-SBT Nacional
 SBT News
 SBT Nova Mutum
 Slime
@@ -97,7 +97,6 @@ TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
 TV Show Fortaleza
-TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
@@ -107,6 +106,7 @@ TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
+TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
