@@ -1,8 +1,8 @@
 novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
-antigo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
+novo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-antigo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+novo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
 antigo	sic-noticias	https://sicnot.live.impresa.pt/sicnot.m3u8
 novo	cnn-portugal	https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 novo	artv-canal-parlamento	https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
@@ -76,6 +76,7 @@ novo	rede-sptv	https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 novo	rede-tv	http://170.83.16.50/REDE_TV/index.m3u8
 novo	rede-tv-mais	https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 novo	redetv-parana	https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+novo	sbt-nacional	https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 novo	sbt-news	https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 novo	sbt-nova-mutum	https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 direto	slime	https://slime.x1co.com.br/hls/stream.m3u8
