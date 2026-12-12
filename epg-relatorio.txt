@@ -77,8 +77,6 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -92,16 +90,15 @@ TV Litoral RN
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
 TV Show Fortaleza
+TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
-TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
