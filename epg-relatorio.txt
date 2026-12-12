@@ -16,7 +16,6 @@ Rádio Sines
 Muzangala TV
 EcoTV
 Reino Infantil
-Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
@@ -55,7 +54,6 @@ Loading
 MBC Brasil TV
 Nova Era TV
 NTV
-O Dia TV
 Petlovers TV
 Plena TV
 RBATV
@@ -66,7 +64,6 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
-SBT Interior
 SBT Nacional
 SBT News
 SBT Nova Mutum
@@ -76,10 +73,11 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
+TV A Folha
 TV Aldeia
 TV Alternativa
-TV Arapuan
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV Caravelas
 TV Cidade Verde Cuiaba
@@ -99,7 +97,6 @@ TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
 TV Show Fortaleza
-TV Sim São Mateus
 TV Sul Bahia
 TV São Raimundo
 TV UFOP
@@ -110,7 +107,6 @@ TV+Pet
 TVCOM DF
 TVCOM Maceió
 TVE RS
-TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
