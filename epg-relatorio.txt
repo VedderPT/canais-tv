@@ -47,6 +47,7 @@ DumDum
 ElyTV
 EUTV
 Fala Litoral
+Fish TV
 ISTV
 J3NEWS TV
 L!ke
@@ -77,7 +78,9 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
+TV Bahia
 TV Brusque
+TV CAJUI WEB
 TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
@@ -90,11 +93,11 @@ TV Litoral RN
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
+TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
-TV Show Fortaleza
 TV Sul Bahia
 TV São Raimundo
 TV UFOP
