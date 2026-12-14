@@ -16,9 +16,7 @@ Rádio Sines
 Muzangala TV
 EcoTV
 Reino Infantil
-Televisao Academica
 TV Cidade
-+MaisUm
 Adesso TV
 Amazon Sat
 Araruna TV
@@ -56,6 +54,7 @@ Loading
 MBC Brasil TV
 Nova Era TV
 NTV
+O Dia TV
 Petlovers TV
 Plena TV
 RBATV
@@ -66,7 +65,7 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
-SBT Nacional
+SBT Interior
 SBT News
 SBT Nova Mutum
 Slime
@@ -75,10 +74,10 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
-TV A Folha
 TV Aldeia
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Caravelas
@@ -88,12 +87,10 @@ TV Curuça
 TV Câmara
 TV Difusao
 TV Guarapari
-TV Guará
 TV Litoral RN
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
