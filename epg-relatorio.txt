@@ -69,6 +69,7 @@ Rede NGT
 Rede SPTV
 Rede TV! Mais
 RedeTV! Parana
+SBT Interior
 SBT Nacional
 SBT News
 SBT Nova Mutum
@@ -81,6 +82,7 @@ TV A Folha
 TV Aldeia
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Caravelas
@@ -91,7 +93,6 @@ TV Câmara
 TV Difusao
 TV Guarapari
 TV Guará
-TV Litoral RN
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
