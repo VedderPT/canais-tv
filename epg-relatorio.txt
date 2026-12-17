@@ -20,7 +20,6 @@ Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
-Amazon Sat
 Araruna TV
 Aratu On
 Band RS
@@ -75,6 +74,7 @@ SBT Nacional
 SBT News
 SBT Nova Mutum
 Slime
+SOU TV
 STZ TV
 Times Brasil
 Tooncast Brasil
@@ -82,7 +82,8 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Brasil Oeste
+TV Arapuan
+TV Bahia
 TV Brusque
 TV CAJUI WEB
 TV Caravelas
@@ -103,6 +104,7 @@ TV Petropolis
 TV Series 1 As Panteras
 TV Sul Bahia
 TV São Raimundo
+TV UFOP
 TV Vila Real
 TV Viçosa
 TV Zoom

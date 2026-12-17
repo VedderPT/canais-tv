@@ -26,7 +26,6 @@ novo	televisao-academica	https://stream-hls.castr-cdn.com/696393a1681ed8469d37ab
 novo	tv-cidade	https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 novo	maisum	https://stream.ichibansys.com:3230/hybrid/play.m3u8
 novo	adesso-tv	https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
-novo	amazon-sat	https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 novo	animal-planet-hd	https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 novo	araruna-tv	https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 novo	aratu-on	https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
@@ -89,6 +88,7 @@ novo	sbt-nacional	https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0
 novo	sbt-news	https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 novo	sbt-nova-mutum	https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 direto	slime	https://slime.x1co.com.br/hls/stream.m3u8
+novo	sou-tv	https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
 novo	stz-tv	https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 novo	times-brasil	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 novo	tooncast-brasil	https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
@@ -96,7 +96,8 @@ novo	tv-a-critica	https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2
 novo	tv-a-folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 novo	tv-aldeia	https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 novo	tv-alternativa	https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
-novo	tv-brasil-oeste	https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+novo	tv-arapuan	https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+novo	tv-bahia	http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 novo	tv-brusque	https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 novo	tv-cajui-web	https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 novo	tv-caravelas	https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
@@ -121,6 +122,7 @@ novo	tv-senado	http://170.83.16.50/TV_SENADO/index.m3u8
 novo	tv-series-1-as-panteras	https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 novo	tv-sul-bahia	https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 novo	tv-sao-raimundo	https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
+novo	tv-ufop	https://app.tvufop.com.br/hls/tvufop.m3u8
 novo	tv-vila-real	https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 novo	tv-vicosa	http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 novo	tv-zoom	https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
