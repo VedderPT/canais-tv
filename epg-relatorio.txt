@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 53
+Canais com guia: 52
 
 Sem guia:
 TVI Ficção
@@ -18,7 +18,6 @@ EcoTV
 Reino Infantil
 Televisao Academica
 TV Cidade
-+MaisUm
 Adesso TV
 Amazon Sat
 Araruna TV
@@ -60,7 +59,6 @@ Nova Era TV
 NTV
 O Dia TV
 Petlovers TV
-Plena TV
 RBATV
 RecordTV Interior SP
 Rede Meio Norte
@@ -81,8 +79,6 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Caravelas
@@ -96,7 +92,6 @@ TV Guará
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
