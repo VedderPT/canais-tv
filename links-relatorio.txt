@@ -1,5 +1,5 @@
 novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
-novo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
+antigo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 novo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
@@ -26,10 +26,8 @@ novo	televisao-academica	https://stream-hls.castr-cdn.com/696393a1681ed8469d37ab
 novo	tv-cidade	https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 novo	maisum	https://stream.ichibansys.com:3230/hybrid/play.m3u8
 novo	adesso-tv	https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
-novo	animal-planet-hd	https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 novo	araruna-tv	https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 novo	aratu-on	https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
-novo	band-rs	https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 novo	canal-25-jundiai	https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 novo	canal-38	https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 novo	canal-do-boi	http://170.83.16.50/CANAL_DO_BOI/index.m3u8
@@ -44,7 +42,6 @@ novo	catve-master-tv	https://5b33b873179a2.streamlock.net:1443/mastertv/livestre
 novo	catve2	https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 novo	chroma-tv	https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 novo	cindie-tv	https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
-novo	cinemax	https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 direto	cinturao-verde	https://play.redecinturaoverde.com.br/playlist.m3u8
 novo	classique-tv	https://stmv1.srvif.com/classique/classique/playlist.m3u8
 novo	com-brasil	https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
@@ -58,9 +55,7 @@ novo	dumdum	http://186.219.52.187/zoomoo/index.m3u8
 novo	elytv	https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 novo	eutv	https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 novo	fala-litoral	https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
-novo	fashiontv	https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 novo	fish-tv	http://170.83.16.50/FISH_TV/index.m3u8
-novo	investigation-discovery	https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
 novo	istv	https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 novo	j3news-tv	https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 novo	l-ke	https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
@@ -71,6 +66,7 @@ novo	nova-era-tv	http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 novo	ntv	https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 novo	o-dia-tv	https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 novo	petlovers-tv	https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+novo	plena-tv	https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
 novo	rbatv	https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 novo	recordtv	https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 direto	recordtv-interior-sp	http://200.77.176.130:8000/udp/224.0.0.4:49152
@@ -106,7 +102,6 @@ novo	tv-clube	https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 novo	tv-curuca	https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 novo	tv-camara	https://stream3.camara.gov.br/tv1/manifest.m3u8
 novo	tv-difusao	https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
-novo	tv-escola	https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 novo	tv-gazeta	http://186.219.52.187/gazeta/index.m3u8
 novo	tv-guarapari	https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 novo	tv-guara	https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
@@ -136,8 +131,6 @@ novo	tvnbn	https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 novo	tvideonews	https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8
 novo	uma-tv	https://umatv.nuvemplay.live/hls/stream.m3u8
 novo	unisul-tv	https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
-novo	urban-docs	https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
-novo	urban-kids	https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
 novo	veja-tv	https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 novo	woohoo	http://170.83.16.50/WOOHOO/index.m3u8
 novo	3cat-plats-bruts	https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8

@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 54
+Canais com guia: 50
 
 Sem guia:
 TVI Ficção
@@ -22,7 +22,6 @@ TV Cidade
 Adesso TV
 Araruna TV
 Aratu On
-Band RS
 Canal 25 Jundiaí
 Canal 38
 Canal Educação
@@ -49,7 +48,6 @@ ElyTV
 EUTV
 Fala Litoral
 Fish TV
-Investigation Discovery
 ISTV
 J3NEWS TV
 L!ke
@@ -60,6 +58,7 @@ Nova Era TV
 NTV
 O Dia TV
 Petlovers TV
+Plena TV
 RBATV
 RecordTV Interior SP
 RecordTV Sao Paulo
@@ -118,8 +117,6 @@ TVNBN
 TVídeoNews
 UMA TV
 UNISUL TV
-Urban Docs
-Urban Kids
 VEJA+ TV
 3Cat Plats bruts
 GREAT! movies
