@@ -15,6 +15,7 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
+Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
@@ -29,6 +30,9 @@ Canal Futura
 Canal Metropolitano de Noticias
 Canal Sete
 Canal UOL
+Catve FM
+Catve Master TV
+Catve2
 Chroma TV
 Cinturao Verde
 Classique TV
@@ -74,12 +78,10 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
-TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
 TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Caravelas
@@ -107,7 +109,6 @@ TV Zoom
 TV+Pet
 TVCOM DF
 TVCOM Maceió
-TVE RS
 TVitapé
 TVLatinaSat
 TVNBN
@@ -127,6 +128,7 @@ TVS Classic Movies
 TVS Drive In Movie
 TVS Film Noir Network
 TVS Hollywood History
+TVS Mainstreet
 TVS Nostalgia
 TVS Nostalgia Movies
 TVS Pet Parade Network
