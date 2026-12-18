@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 50
+Canais com guia: 49
 
 Sem guia:
 TVI Ficção
@@ -15,6 +15,7 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
+Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
@@ -78,10 +79,12 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
+TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Caravelas
@@ -109,6 +112,7 @@ TV Zoom
 TV+Pet
 TVCOM DF
 TVCOM Maceió
+TVE RS
 TVitapé
 TVLatinaSat
 TVNBN
@@ -183,6 +187,7 @@ Terra Mater WILD
 TVS Travel Network
 ADN TV+
 Boing HD
+Caillou
 Clan
 Gong
 Kartoon Channel!
