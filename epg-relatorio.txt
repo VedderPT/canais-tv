@@ -16,7 +16,6 @@ Rádio Sines
 Muzangala TV
 EcoTV
 Reino Infantil
-Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
@@ -82,9 +81,7 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Arapuan
 TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
