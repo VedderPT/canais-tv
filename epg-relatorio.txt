@@ -24,7 +24,6 @@ AgroCanal
 Amazon Sat
 Araruna TV
 Aratu On
-Canal 25 Jundiaí
 Canal 38
 Canal Educação
 Canal FDR
@@ -83,6 +82,8 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
+TV Arapuan
+TV Bahia
 TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
@@ -98,11 +99,11 @@ TV Guará
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
+TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
-TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
