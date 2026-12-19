@@ -83,7 +83,7 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -98,7 +98,6 @@ TV Guará
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
@@ -117,6 +116,7 @@ TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
+UMA TV
 UNISUL TV
 VEJA+ TV
 3Cat Plats bruts
