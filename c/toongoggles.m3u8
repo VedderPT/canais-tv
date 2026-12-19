@@ -2,12 +2,12 @@
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",AVERAGE-BANDWIDTH=3291200,RESOLUTION=1280x720,FRAME-RATE=30.0,BANDWIDTH=3414400,CLOSED-CAPTIONS=NONE
-https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/e6199503-f7a1-42c2-bc99-0512072d1422/0.m3u8
+https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/fbbd5190-fba6-433e-9c2f-cc3f0aa9f410/0.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",AVERAGE-BANDWIDTH=1861200,RESOLUTION=960x540,FRAME-RATE=30.0,BANDWIDTH=1927200,CLOSED-CAPTIONS=NONE
-https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/e6199503-f7a1-42c2-bc99-0512072d1422/1.m3u8
+https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/fbbd5190-fba6-433e-9c2f-cc3f0aa9f410/1.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",AVERAGE-BANDWIDTH=1311200,RESOLUTION=854x480,FRAME-RATE=30.0,BANDWIDTH=1355200,CLOSED-CAPTIONS=NONE
-https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/e6199503-f7a1-42c2-bc99-0512072d1422/2.m3u8
+https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/fbbd5190-fba6-433e-9c2f-cc3f0aa9f410/2.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001e,mp4a.40.2",AVERAGE-BANDWIDTH=1091200,RESOLUTION=640x360,FRAME-RATE=30.0,BANDWIDTH=1126400,CLOSED-CAPTIONS=NONE
-https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/e6199503-f7a1-42c2-bc99-0512072d1422/3.m3u8
+https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/fbbd5190-fba6-433e-9c2f-cc3f0aa9f410/3.m3u8
 #EXT-X-STREAM-INF:CODECS="avc1.64001f,mp4a.40.2",AVERAGE-BANDWIDTH=2191200,RESOLUTION=1280x720,FRAME-RATE=30.0,BANDWIDTH=2270400,CLOSED-CAPTIONS=NONE
-https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/e6199503-f7a1-42c2-bc99-0512072d1422/4.m3u8
+https://d1eg24xrsfr6kv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/fbbd5190-fba6-433e-9c2f-cc3f0aa9f410/4.m3u8

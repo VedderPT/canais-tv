@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 49
+Canais com guia: 51
 
 Sem guia:
 TVI Ficção
@@ -20,6 +20,7 @@ Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
+AgroCanal
 Amazon Sat
 Araruna TV
 Aratu On
@@ -82,11 +83,10 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Arapuan
 TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
+TV Camara
 TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
@@ -117,7 +117,6 @@ TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
-UMA TV
 UNISUL TV
 VEJA+ TV
 3Cat Plats bruts
