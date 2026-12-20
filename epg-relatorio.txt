@@ -27,6 +27,7 @@ Aratu On
 Canal 25 Jundiaí
 Canal 38
 Canal Educação
+Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
 Canal Sete
@@ -81,8 +82,6 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
-TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -90,14 +89,11 @@ TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
 TV Curuça
-TV Câmara
 TV Difusao
-TV Guarapari
 TV Guará
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
@@ -113,6 +109,7 @@ TVCOM Maceió
 TVE RS
 TVitapé
 TVLatinaSat
+TVNBN
 TVídeoNews
 UMA TV
 UNISUL TV
