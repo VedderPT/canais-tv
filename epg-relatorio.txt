@@ -16,6 +16,7 @@ Rádio Sines
 Muzangala TV
 EcoTV
 Reino Infantil
+Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
@@ -26,7 +27,6 @@ Aratu On
 Canal 25 Jundiaí
 Canal 38
 Canal Educação
-Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
 Canal Sete
@@ -46,6 +46,7 @@ Cultura Fast
 Demais TV
 DumDum
 ElyTV
+EUTV
 Fala Litoral
 Fish TV
 ISTV
@@ -58,7 +59,6 @@ Nova Era TV
 NTV
 O Dia TV
 Petlovers TV
-Plena TV
 RBATV
 RecordTV Interior SP
 RecordTV Sao Paulo
@@ -110,9 +110,9 @@ TV Zoom
 TV+Pet
 TVCOM DF
 TVCOM Maceió
+TVE RS
 TVitapé
 TVLatinaSat
-TVNBN
 TVídeoNews
 UMA TV
 UNISUL TV
