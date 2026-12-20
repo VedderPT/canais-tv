@@ -15,7 +15,6 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
-Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
@@ -41,7 +40,6 @@ Classique TV
 COM Brasil
 Conecta Mais TV
 ConecTV Brasil
-Conexao TV
 Conexão TV
 Cultura Fast
 Demais TV
@@ -60,6 +58,7 @@ Nova Era TV
 NTV
 O Dia TV
 Petlovers TV
+Plena TV
 RBATV
 RecordTV Interior SP
 RecordTV Sao Paulo
@@ -82,6 +81,7 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -193,4 +193,3 @@ TVS Hi Tops
 TVS Pinball Network
 Watch it KID!
 Camera Smile
-TVS Comedy Network

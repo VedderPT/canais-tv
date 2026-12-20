@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=7807230,CODECS="avc1.64002a,mp4a.40.2",RESOLUTION=1920x1080
-http://streaming.procergs.com.br:1935/tve/stve/chunklist_w790392058.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=7669266,CODECS="avc1.64002a,mp4a.40.2",RESOLUTION=1920x1080
+http://streaming.procergs.com.br:1935/tve/stve/chunklist_w1130701547.m3u8
