@@ -58,6 +58,7 @@ Nova Era TV
 NTV
 O Dia TV
 Petlovers TV
+Plena TV
 RBATV
 RecordTV Interior SP
 RecordTV Sao Paulo
@@ -80,8 +81,8 @@ TV A Critica
 TV A Folha
 TV Aldeia
 TV Alternativa
+TV Arapuan
 TV Bahia
-TV Brusque
 TV CAJUI WEB
 TV Camara
 TV Caravelas
@@ -100,6 +101,7 @@ TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
+TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Viçosa
