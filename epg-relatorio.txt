@@ -40,6 +40,7 @@ Classique TV
 COM Brasil
 Conecta Mais TV
 ConecTV Brasil
+Conexao TV
 Conexão TV
 Cultura Fast
 Demais TV
@@ -83,6 +84,7 @@ TV Aldeia
 TV Alternativa
 TV Arapuan
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -102,7 +104,6 @@ TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
-TV Show Fortaleza
 TV Sul Bahia
 TV São Raimundo
 TV UFOP
