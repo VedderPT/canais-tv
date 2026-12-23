@@ -15,9 +15,11 @@ RFPtv
 Rádio Sines
 Muzangala TV
 EcoTV
+Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
+1001 Noites
 Adesso TV
 AgroCanal
 Amazon Sat
@@ -78,7 +80,6 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
-TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
@@ -91,6 +92,7 @@ TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
 TV Curuça
+TV Câmara
 TV Difusao
 TV Guarapari
 TV Guará
@@ -114,7 +116,6 @@ TVCOM Maceió
 TVE RS
 TVitapé
 TVLatinaSat
-TVNBN
 TVídeoNews
 UMA TV
 UNISUL TV
