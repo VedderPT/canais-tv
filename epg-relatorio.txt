@@ -19,7 +19,6 @@ Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
-1001 Noites
 Adesso TV
 AgroCanal
 Amazon Sat
@@ -80,6 +79,7 @@ STZ TV
 Times Brasil
 Tooncast Brasil
 TV A Critica
+TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
@@ -116,6 +116,7 @@ TVCOM Maceió
 TVE RS
 TVitapé
 TVLatinaSat
+TVNBN
 TVídeoNews
 UMA TV
 UNISUL TV
