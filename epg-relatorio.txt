@@ -44,7 +44,6 @@ Conexao TV
 Conexão TV
 Cultura Fast
 Demais TV
-DumDum
 ElyTV
 EUTV
 Fala Litoral
@@ -92,7 +91,6 @@ TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
 TV Curuça
-TV Câmara
 TV Difusao
 TV Guarapari
 TV Guará
@@ -104,11 +102,11 @@ TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
 TV Series 1 As Panteras
+TV Show Fortaleza
 TV Sul Bahia
 TV São Raimundo
 TV UFOP
 TV Vila Real
-TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
@@ -121,6 +119,7 @@ TVídeoNews
 UMA TV
 UNISUL TV
 VEJA+ TV
+Xsports
 3Cat Plats bruts
 GREAT! movies
 GREAT! romance

@@ -2,7 +2,7 @@ novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 novo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-antigo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+novo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
 antigo	sic-noticias	https://sicnot.live.impresa.pt/sicnot.m3u8
 novo	cnn-portugal	https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 novo	artv-canal-parlamento	https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
@@ -53,7 +53,6 @@ novo	conexao-tv	https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlis
 novo	conexao-tv-2	https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 novo	cultura-fast	https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 novo	demais-tv	https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
-novo	dumdum	http://186.219.52.187/zoomoo/index.m3u8
 novo	elytv	https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 novo	eutv	https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 novo	fala-litoral	https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
@@ -92,7 +91,7 @@ novo	stz-tv	https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist
 novo	times-brasil	https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 novo	tooncast-brasil	https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 novo	tv-a-critica	https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-novo	tv-a-folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
+antigo	tv-a-folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 novo	tv-aldeia	https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 novo	tv-alternativa	https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 novo	tv-arapuan	https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
@@ -105,10 +104,9 @@ novo	tv-caravelas	https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/play
 novo	tv-cidade-verde-cuiaba	https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 novo	tv-clube	https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
 novo	tv-curuca	https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
-novo	tv-camara-2	https://stream3.camara.gov.br/tv1/manifest.m3u8
 novo	tv-difusao	https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
 novo	tv-gazeta	http://186.219.52.187/gazeta/index.m3u8
-antigo	tv-guarapari	https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
+novo	tv-guarapari	https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 novo	tv-guara	https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
 novo	tv-justica	http://170.83.16.50/TV_JUSTICA/index.m3u8
 novo	tv-mais-marica	https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
@@ -120,11 +118,11 @@ novo	tv-passo-fundo	https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/pla
 novo	tv-petropolis	https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 novo	tv-senado	http://170.83.16.50/TV_SENADO/index.m3u8
 novo	tv-series-1-as-panteras	https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+novo	tv-show-fortaleza	https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
 novo	tv-sul-bahia	https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 novo	tv-sao-raimundo	https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 novo	tv-ufop	https://app.tvufop.com.br/hls/tvufop.m3u8
 novo	tv-vila-real	https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
-novo	tv-vicosa	http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 novo	tv-zoom	https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 novo	tv-pet	https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 novo	tvcom-df	https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
@@ -138,6 +136,7 @@ novo	uma-tv	https://umatv.nuvemplay.live/hls/stream.m3u8
 novo	unisul-tv	https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 novo	veja-tv	https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 novo	woohoo	http://170.83.16.50/WOOHOO/index.m3u8
+novo	xsports	http://186.219.52.187/zoomoo/index.m3u8
 novo	3cat-plats-bruts	https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 novo	classic-cinema	https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 novo	filmrise-classic-tv	https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
