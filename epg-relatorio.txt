@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 51
+Canais com guia: 49
 
 Sem guia:
 TVI Ficção
@@ -18,11 +18,12 @@ EcoTV
 Reino Infantil
 TV Cidade
 +MaisUm
+1001 Noites
 Adesso TV
 AgroCanal
+Amazon Sat
 Araruna TV
 Aratu On
-Canal 25 Jundiaí
 Canal 38
 Canal Educação
 Canal FDR
@@ -39,14 +40,13 @@ Classique TV
 COM Brasil
 Conecta Mais TV
 ConecTV Brasil
-Conexao TV
 Conexão TV
 Cultura Fast
 Demais TV
 ElyTV
-EUTV
 Fala Litoral
 Fish TV
+ISTV
 J3NEWS TV
 L!ke
 Lamore Rock Show WebTV
@@ -80,6 +80,7 @@ TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
+TV Bahia
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -113,14 +114,10 @@ TVitapé
 TVLatinaSat
 TVídeoNews
 UMA TV
+UNISUL TV
 VEJA+ TV
 Xsports
 3Cat Plats bruts
-GREAT! movies
-GREAT! romance
-Sony One Favoris
-Sony One Hits Action
-Sony One Hits Comedie
 The Loop
 TVS Cipher Network
 TVS Classic Movies
@@ -136,30 +133,17 @@ TVS Tally Ho
 TVS Tavern
 TVS Western Movie
 WFXT-DT2
-Sony One Blacklist
 TVE Star
 TVE Star HD
 American Ninja Warrior
 Esport3
-Eurovision Sport
-FIFA+ French
-FIFA+ German
-FIFA+ Hispanic America
-FIFA+ Italy
-FIFA+ Portuguese
-FIFA+ Spain
-FIFA+ United States
-FIFA+ Women
-Horse & Country TV
 Inter TV
-L'Equipe
 Racer Network
 Rally TV
 Real Madrid TV
 Real Madrid TV English HD
 Sportitalia Solocalcio
 Sports First TV
-talkSPORT
 Tennis Channel
 TVS Bowling Network
 TVS Boxing
@@ -179,16 +163,12 @@ NatureTime
 Pocono Television Network
 Terra Mater WILD
 TVS Travel Network
-ADN TV+
 Boing HD
-Caillou
 Clan
-Gong
 Kartoon Channel!
 KiKA
 MeTV Toons
 Smurf TV
-Tiny Pop
 TVS Hi Tops
 TVS Pinball Network
 Watch it KID!
