@@ -16,12 +16,10 @@ Rádio Sines
 Muzangala TV
 EcoTV
 Reino Infantil
-Televisao Academica
 TV Cidade
 +MaisUm
 Adesso TV
 AgroCanal
-Amazon Sat
 Araruna TV
 Aratu On
 Canal 25 Jundiaí
@@ -49,7 +47,6 @@ ElyTV
 EUTV
 Fala Litoral
 Fish TV
-ISTV
 J3NEWS TV
 L!ke
 Lamore Rock Show WebTV
@@ -83,8 +80,6 @@ TV A Folha
 TV Aldeia
 TV Alternativa
 TV Arapuan
-TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -116,10 +111,8 @@ TVCOM Maceió
 TVE RS
 TVitapé
 TVLatinaSat
-TVNBN
 TVídeoNews
 UMA TV
-UNISUL TV
 VEJA+ TV
 Xsports
 3Cat Plats bruts
