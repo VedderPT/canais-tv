@@ -40,10 +40,12 @@ Cinturao Verde
 Classique TV
 COM Brasil
 Conecta Mais TV
+ConecTV Brasil
 Conexão TV
 Cultura Fast
 Demais TV
 ElyTV
+EUTV
 Fala Litoral
 Fish TV
 ISTV
@@ -78,7 +80,6 @@ Tooncast Brasil
 TV A Critica
 TV Aldeia
 TV Alternativa
-TV Arapuan
 TV Bahia
 TV Brusque
 TV CAJUI WEB
@@ -110,6 +111,7 @@ TVCOM Maceió
 TVE RS
 TVitapé
 TVLatinaSat
+TVNBN
 TVídeoNews
 UMA TV
 UNISUL TV
