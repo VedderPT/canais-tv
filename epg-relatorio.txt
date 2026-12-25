@@ -6,10 +6,18 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 33
+Canais com guia: 50
 
 Sem guia:
+TVI Ficção
+ON FM
+RFPtv
+Rádio Sines
 Muzangala TV
+EcoTV
+Reino Infantil
+Televisao Academica
+TV Cidade
 +MaisUm
 Adesso TV
 AgroCanal
@@ -21,7 +29,6 @@ Canal Educação
 Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
-Canal Sete
 Canal UOL
 Catve FM
 Catve Master TV
@@ -32,6 +39,7 @@ Classique TV
 COM Brasil
 Conecta Mais TV
 ConecTV Brasil
+Conexao TV
 Conexão TV
 Cultura Fast
 Demais TV
@@ -41,6 +49,7 @@ Fala Litoral
 Fish TV
 ISTV
 J3NEWS TV
+KpopTV Play
 L!ke
 Lamore Rock Show WebTV
 Loading
@@ -52,7 +61,6 @@ Petlovers TV
 Plena TV
 RBATV
 RecordTV Interior SP
-RecordTV Sao Paulo
 Rede Meio Norte
 Rede Minas
 Rede NGT
@@ -72,6 +80,7 @@ TV A Critica
 TV Aldeia
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -95,6 +104,7 @@ TV Show Fortaleza
 TV São Raimundo
 TV UFOP
 TV Vila Real
+TV Viçosa
 TV Zoom
 TV+Pet
 TVCOM DF
@@ -132,6 +142,16 @@ TVE Star
 TVE Star HD
 American Ninja Warrior
 Esport3
+Eurovision Sport
+FIFA+ French
+FIFA+ German
+FIFA+ Hispanic America
+FIFA+ Italy
+FIFA+ Portuguese
+FIFA+ Spain
+FIFA+ United States
+FIFA+ Women
+Horse & Country TV
 Inter TV
 L'Equipe
 Racer Network
@@ -140,6 +160,7 @@ Real Madrid TV
 Real Madrid TV English HD
 Sportitalia Solocalcio
 Sports First TV
+talkSPORT
 Tennis Channel
 TVS Bowling Network
 TVS Boxing
@@ -149,11 +170,15 @@ TVS Sports Bureau
 TVS Turbo
 TVS Women Sports
 XFC TV
+Adventure Earth
+Autentic History
+Curiosity NOW EN
 Dateline 24/7
 Fun Roads
 Italiana
 NatureTime
 Pocono Television Network
+Terra Mater WILD
 TVS Travel Network
 ADN TV+
 Boing HD
@@ -161,8 +186,10 @@ Caillou
 Clan
 Gong
 Kartoon Channel!
+KiKA
 MeTV Toons
 Smurf TV
+Tiny Pop
 TVS Hi Tops
 TVS Pinball Network
 Watch it KID!
