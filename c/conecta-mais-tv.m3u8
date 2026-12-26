@@ -1,3 +1,3 @@
 #EXTM3U
 #EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=160000,BANDWIDTH=190000,RESOLUTION=1920x1080,FRAME-RATE=29.970,CODECS="avc1.42c028,mp4a.40.2",CLOSED-CAPTIONS=NONE
-https://adylnet.streampool.net/10324/live/hls/Conecta/tracks-v1a1/spntl=id=EteDyhVShfE-gGMSLM0Arfg~hmac=28981a1c51ab269a2cb50a6f820084849a0e4794fed5f33e7267a05c60bde09a/mono.ts.m3u8
+https://adylnet.streampool.net/10324/live/hls/Conecta/tracks-v1a1/spntl=id=EteDyhVShfE-PWaFrJH96SY~hmac=3cee3defb42181559dcfac5996379bc0e7d6e7cfca27ac3f4de9444174a871a6/mono.ts.m3u8
