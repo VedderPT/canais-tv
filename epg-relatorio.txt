@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 50
+Canais com guia: 51
 
 Sem guia:
 TVI Ficção
@@ -19,6 +19,7 @@ Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
+1001 Noites
 Adesso TV
 AgroCanal
 Amazon Sat
@@ -29,6 +30,7 @@ Canal Educação
 Canal FDR
 Canal Futura
 Canal Metropolitano de Noticias
+Canal Sete
 Canal UOL
 Catve FM
 Catve Master TV
@@ -61,6 +63,7 @@ Petlovers TV
 Plena TV
 RBATV
 RecordTV Interior SP
+RecordTV Sao Paulo
 Rede Meio Norte
 Rede Minas
 Rede NGT
@@ -79,8 +82,6 @@ Tooncast Brasil
 TV A Critica
 TV Aldeia
 TV Alternativa
-TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -88,14 +89,12 @@ TV Caravelas
 TV Cidade Verde Cuiaba
 TV Clube
 TV Curuça
-TV Câmara
 TV Difusao
 TV Guarapari
 TV Guará
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
