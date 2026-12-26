@@ -83,6 +83,7 @@ TV A Critica
 TV Aldeia
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -107,11 +108,9 @@ TV São Raimundo
 TV UFOP
 TV Vila Real
 TV Viçosa
-TV Zoom
 TV+Pet
 TVCOM DF
 TVCOM Maceió
-TVE RS
 TVitapé
 TVLatinaSat
 TVNBN
