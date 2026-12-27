@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 51
+Canais com guia: 50
 
 Sem guia:
 TVI Ficção
@@ -24,6 +24,7 @@ AgroCanal
 Amazon Sat
 Araruna TV
 Aratu On
+Canal 25 Jundiaí
 Canal 38
 Canal Educação
 Canal FDR
@@ -82,8 +83,6 @@ Tooncast Brasil
 TV A Critica
 TV Aldeia
 TV Alternativa
-TV Bahia
-TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -93,12 +92,10 @@ TV Clube
 TV Curuça
 TV Câmara
 TV Difusao
-TV Guarapari
 TV Guará
 TV Mais Maricá
 TV Marajoara
 TV Mega Brejo
-TV Metropole
 TV Paraná Turismo
 TV Passo Fundo
 TV Petropolis
@@ -111,6 +108,7 @@ TV Viçosa
 TV+Pet
 TVCOM DF
 TVCOM Maceió
+TVE RS
 TVitapé
 TVLatinaSat
 TVNBN
