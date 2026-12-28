@@ -84,6 +84,7 @@ TV A Critica
 TV Aldeia
 TV Alternativa
 TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -186,7 +187,6 @@ ADN TV+
 Boing HD
 Caillou
 Clan
-Gong
 Kartoon Channel!
 KiKA
 MeTV Toons
