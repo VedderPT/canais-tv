@@ -6,7 +6,7 @@ https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DISTROTV1.xml.gz
 
-Canais com guia: 50
+Canais com guia: 51
 
 Sem guia:
 TVI Ficção
@@ -14,12 +14,10 @@ ON FM
 RFPtv
 Rádio Sines
 Muzangala TV
-EcoTV
 Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
-1001 Noites
 Adesso TV
 AgroCanal
 Amazon Sat
@@ -84,7 +82,7 @@ Tooncast Brasil
 TV A Critica
 TV Aldeia
 TV Alternativa
-TV Bahia
+TV Arapuan
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -118,7 +116,6 @@ TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
-UMA TV
 UNISUL TV
 VEJA+ TV
 Xsports
