@@ -33,13 +33,15 @@ PORTUGAL = [
 CORRECOES = {
     # a versão HD (rtpClean2HD) passou a ter DRM; a versão normal não tem
     "RTP 2": ["https://streaming-live.rtp.pt/liverepeater/rtp2.smil/playlist.m3u8"],
+    # sic.m3u8 ficou parado (uma gravação antiga em ciclo); o direto está em sic1080p/sic540p
+    "SIC": ["https://sic.live.impresa.pt/sic1080p.m3u8", "https://sic.live.impresa.pt/sic540p.m3u8"],
 }
 
 # Entradas de reserva para canais portugueses que desapareçam das fontes públicas
 _UA_FF = "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0"
 RESERVA = {
     "SIC": ['#EXTINF:-1 tvg-id="SIC.pt@SD",SIC', "#EXTVLCOPT:http-referrer=https://sic.pt/", _UA_FF,
-            "https://sic.live.impresa.pt/sic.m3u8"],
+            "https://sic.live.impresa.pt/sic1080p.m3u8"],
     "SIC Notícias": ['#EXTINF:-1 tvg-id="SICNoticias.pt@SD",SIC Notícias', "#EXTVLCOPT:http-referrer=https://sicnoticias.pt/",
                      _UA_FF, "https://sicnot.live.impresa.pt/sicnot.m3u8"],
     "RTP 2": ['#EXTINF:-1 tvg-id="RTP2.pt@SD",RTP 2',
@@ -165,6 +167,8 @@ def tem_drm(b):
         if "#EXT-X-STREAM-INF" in texto:
             var = next(l for l in texto.splitlines() if l and not l.startswith("#"))
             final, texto = ler_m3u8(urljoin(final, var.strip()), ua)
+        if "#EXT-X-ENDLIST" in texto:  # não é um direto (gravação parada)
+            return True
         return bool(re.search(r"#EXT-X-KEY:.*(SAMPLE-AES|skd://|com\.widevine|com\.microsoft\.playready)", texto))
     except Exception:
         return False
@@ -358,6 +362,8 @@ def links_fixos(blocos_finais):
             final, texto = ler_m3u8(url, ua)
             if not texto.lstrip().startswith("#EXTM3U"):
                 raise ValueError("não é HLS")
+            if "#EXT-X-ENDLIST" in texto:
+                raise ValueError("não é um direto")
             if "#EXT-X-STREAM-INF" in texto:
                 conteudo = absolutos(texto, final)
             else:  # lista de segmentos ao vivo: aponta para ela
