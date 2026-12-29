@@ -31,7 +31,20 @@ PORTUGAL = [
 
 # Endereços corrigidos à mão, experimentados antes dos das fontes.
 CORRECOES = {
-    "RTP 2": ["https://streaming-live.rtp.pt/liverepeater/rtpClean2HD.smil/playlist.m3u8"],
+    # a versão HD (rtpClean2HD) passou a ter DRM; a versão normal não tem
+    "RTP 2": ["https://streaming-live.rtp.pt/liverepeater/rtp2.smil/playlist.m3u8"],
+}
+
+# Entradas de reserva para canais portugueses que desapareçam das fontes públicas
+_UA_FF = "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0"
+RESERVA = {
+    "SIC": ['#EXTINF:-1 tvg-id="SIC.pt@SD",SIC', "#EXTVLCOPT:http-referrer=https://sic.pt/", _UA_FF,
+            "https://sic.live.impresa.pt/sic.m3u8"],
+    "SIC Notícias": ['#EXTINF:-1 tvg-id="SICNoticias.pt@SD",SIC Notícias', "#EXTVLCOPT:http-referrer=https://sicnoticias.pt/",
+                     _UA_FF, "https://sicnot.live.impresa.pt/sicnot.m3u8"],
+    "RTP 2": ['#EXTINF:-1 tvg-id="RTP2.pt@SD",RTP 2',
+              "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",
+              "https://streaming-live.rtp.pt/liverepeater/rtp2.smil/playlist.m3u8"],
 }
 
 # Guia de programação (EPG): fontes públicas em formato XMLTV.
@@ -138,6 +151,21 @@ def funciona(url):
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Range": "bytes=0-2047"})
         with urllib.request.urlopen(req, timeout=12) as r:
             return r.status < 400 and len(r.read(2048)) > 0
+    except Exception:
+        return False
+
+
+def tem_drm(b):
+    """Vê se o canal está cifrado com DRM (não toca no TiviMate). Se não der para ler, assume que não."""
+    from urllib.parse import urljoin
+    m = [l for l in b if l.startswith("#EXTVLCOPT:http-user-agent=")]
+    ua = m[0].split("=", 1)[1] if m else UA
+    try:
+        final, texto = ler_m3u8(b[-1], ua)
+        if "#EXT-X-STREAM-INF" in texto:
+            var = next(l for l in texto.splitlines() if l and not l.startswith("#"))
+            final, texto = ler_m3u8(urljoin(final, var.strip()), ua)
+        return bool(re.search(r"#EXT-X-KEY:.*(SAMPLE-AES|skd://|com\.widevine|com\.microsoft\.playready)", texto))
     except Exception:
         return False
 
@@ -367,12 +395,17 @@ def main():
     # 1) Portugal fixo: escolhe a melhor versão (1.ª da lista iptv-org, que vem ordenada por qualidade)
     for alvo, grupo in PORTUGAL:
         opcoes = [b for b in listas["pt"] if limpo(nome(b)).lower() == alvo.lower() and not HOSTS_SUSPEITOS.search(b[-1])]
+        if not opcoes and alvo in RESERVA:
+            print(f"aviso: {alvo} não está nas fontes; uso a entrada de reserva")
+            opcoes = [list(RESERVA[alvo])]
         if not opcoes:
             print(f"aviso: {alvo} não encontrado nas fontes")
             continue
         # mantém as linhas de opções (user-agent, referrer) do canal original
         extra = [opcoes[0][:-1] + [u] for u in CORRECOES.get(alvo, [])]
         opcoes = extra + opcoes
+        sem_drm = [b for b in opcoes if not tem_drm(b)]
+        opcoes = sem_drm or opcoes
         if TESTAR:
             bons = [b for b in opcoes if funciona(b[-1])]
             opcoes = bons or opcoes  # se nenhum responder daqui (bloqueio geográfico), mantém mesmo assim
