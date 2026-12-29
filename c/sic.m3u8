@@ -1,3 +1,5 @@
 #EXTM3U
-#EXT-X-STREAM-INF:BANDWIDTH=2500000
-https://sic.live.impresa.pt/sic.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=4500000,RESOLUTION=1920x1080
+https://sic.live.impresa.pt/sic1080p.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=960x540
+https://sic.live.impresa.pt/sic540p.m3u8
