@@ -14,6 +14,7 @@ ON FM
 RFPtv
 Rádio Sines
 Muzangala TV
+EcoTV
 Reino Infantil
 Televisao Academica
 TV Cidade
@@ -83,6 +84,8 @@ TV A Critica
 TV Aldeia
 TV Alternativa
 TV Arapuan
+TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
@@ -116,6 +119,7 @@ TVitapé
 TVLatinaSat
 TVNBN
 TVídeoNews
+UMA TV
 UNISUL TV
 VEJA+ TV
 Xsports
