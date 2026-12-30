@@ -24,7 +24,6 @@ AgroCanal
 Amazon Sat
 Araruna TV
 Aratu On
-Canal 25 Jundiaí
 Canal 38
 Canal Educação
 Canal FDR
@@ -56,6 +55,7 @@ L!ke
 Lamore Rock Show WebTV
 Loading
 MBC Brasil TV
+NERY TV
 Nova Era TV
 NTV
 O Dia TV
@@ -84,6 +84,7 @@ TV A Critica
 TV Aldeia
 TV Alternativa
 TV Arapuan
+TV Bahia
 TV Brusque
 TV CAJUI WEB
 TV Camara
