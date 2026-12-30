@@ -1,8 +1,8 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=1990770,AVERAGE-BANDWIDTH=1699520,RESOLUTION=1920x1080,CODECS="avc1.4d0029,mp4a.40.2",FRAME-RATE=25.000
-https://www.khuwemultimedia.com/abr/reinoinfantiltv/run-dynamic-6yhrt9qi/1080p/index.m3u8
-#EXT-X-STREAM-INF:BANDWIDTH=1371573,AVERAGE-BANDWIDTH=1038638,RESOLUTION=1280x720,CODECS="avc1.42c01f,mp4a.40.2",FRAME-RATE=25.000
-https://www.khuwemultimedia.com/abr/reinoinfantiltv/run-dynamic-6yhrt9qi/720p/index.m3u8
-#EXT-X-STREAM-INF:BANDWIDTH=704812,AVERAGE-BANDWIDTH=567635,RESOLUTION=640x360,CODECS="avc1.42c01e,mp4a.40.2",FRAME-RATE=25.000
-https://www.khuwemultimedia.com/abr/reinoinfantiltv/run-dynamic-6yhrt9qi/360p/index.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=2117896,AVERAGE-BANDWIDTH=1706288,RESOLUTION=1920x1080,CODECS="avc1.4d0029,mp4a.40.2",FRAME-RATE=25.000
+https://www.khuwemultimedia.com/abr/reinoinfantiltv/run-dynamic-dxc8vkxx/1080p/index.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=1666470,AVERAGE-BANDWIDTH=1182019,RESOLUTION=1280x720,CODECS="avc1.42c01f,mp4a.40.2",FRAME-RATE=25.000
+https://www.khuwemultimedia.com/abr/reinoinfantiltv/run-dynamic-dxc8vkxx/720p/index.m3u8
+#EXT-X-STREAM-INF:BANDWIDTH=781780,AVERAGE-BANDWIDTH=604984,RESOLUTION=640x360,CODECS="avc1.42c01e,mp4a.40.2",FRAME-RATE=25.000
+https://www.khuwemultimedia.com/abr/reinoinfantiltv/run-dynamic-dxc8vkxx/360p/index.m3u8
