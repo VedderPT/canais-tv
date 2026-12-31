@@ -19,6 +19,7 @@ Reino Infantil
 Televisao Academica
 TV Cidade
 +MaisUm
+1001 Noites
 Adesso TV
 AgroCanal
 Amazon Sat
@@ -84,6 +85,8 @@ TV A Critica
 TV Aldeia
 TV Alternativa
 TV Arapuan
+TV Bahia
+TV Brasil Oeste
 TV Brusque
 TV CAJUI WEB
 TV Camara
