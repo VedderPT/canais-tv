@@ -2,7 +2,7 @@ novo	rtp-1	https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 novo	rtp-2	https://streaming-live.rtp.pt/liverepeater/rtp2.smil/playlist.m3u8
 antigo	sic	https://sic.live.impresa.pt/sic1080p.m3u8
 novo	tvi	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-novo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
+antigo	rtp-noticias	https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8
 antigo	sic-noticias	https://sicnot.live.impresa.pt/sicnot.m3u8
 novo	cnn-portugal	https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 novo	artv-canal-parlamento	https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
@@ -10,9 +10,9 @@ novo	tvi-ficcao	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m
 novo	tvi-reality	https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
 antigo	rtp-memoria	https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
 novo	rtp-acores	https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
-antigo	rtp-madeira	https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
+novo	rtp-madeira	https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
 novo	porto-canal	https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
-novo	rtp-africa	https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
+antigo	rtp-africa	https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
 novo	rtp-mundo	https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
 novo	on-fm	https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 novo	rfptv	https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
@@ -25,7 +25,7 @@ novo	reino-infantil	https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinf
 novo	televisao-academica	https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
 novo	tv-cidade	https://stmv1.srvif.com/tvcidade/tvcidade/playlist.m3u8
 novo	maisum	https://stream.ichibansys.com:3230/hybrid/play.m3u8
-novo	adesso-tv	https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
+antigo	adesso-tv	https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 novo	agrocanal	http://186.219.52.187/agro_canal/index.m3u8
 novo	amazon-sat	https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 novo	araruna-tv	https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
@@ -37,6 +37,7 @@ novo	canal-fdr	https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4d
 novo	canal-futura	http://170.83.16.50/FUTURA/index.m3u8
 novo	canal-metropolitano-de-noticias	https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 novo	canal-rural	http://186.219.52.187/canal_rural/index.m3u8
+novo	canal-sete	http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
 novo	canal-uol	https://video24.mais.uol.com.br/live/6146.m3u8
 novo	catve-fm	https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8
 novo	catve-master-tv	https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
