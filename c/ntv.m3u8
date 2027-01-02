@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=1119601,FRAME-RATE=50,RESOLUTION=640x360,CODECS="avc1.64001f,mp4a.40.2"
-https://cdn.livespanel.com/nossatv/nossatv/chunks.m3u8?nimblesessionid=13872880
+#EXT-X-STREAM-INF:BANDWIDTH=1111302,FRAME-RATE=50,RESOLUTION=640x360,CODECS="avc1.64001f,mp4a.40.2"
+https://cdn.livespanel.com/nossatv/nossatv/chunks.m3u8?nimblesessionid=13969601

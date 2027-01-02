@@ -14,7 +14,6 @@ ON FM
 RFPtv
 Rádio Sines
 Muzangala TV
-EcoTV
 Reino Infantil
 Televisao Academica
 TV Cidade
@@ -106,7 +105,6 @@ TV Ra Tim Bum
 TV Series 1 As Panteras
 TV Show Fortaleza
 TV São Raimundo
-TV UFOP
 TV Vila Real
 TV Viçosa
 TV Zoom
