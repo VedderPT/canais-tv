@@ -2,8 +2,8 @@
 #EXT-X-VERSION:6
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:BANDWIDTH=2186383,RESOLUTION=1280x720,NAME="720p"
-https://streaming.ecotv.co.mz/hls/src/index.m3u8?s=4e3b5be2c0a3318482b010664b0132f8
+https://streaming.ecotv.co.mz/hls/src/index.m3u8?s=3e2250999a3a55d6950320dcd47f4fb9
 #EXT-X-STREAM-INF:BANDWIDTH=880000,RESOLUTION=854x480,NAME="480p"
-https://streaming.ecotv.co.mz/hls/480p/index.m3u8?s=4e3b5be2c0a3318482b010664b0132f8
+https://streaming.ecotv.co.mz/hls/480p/index.m3u8?s=3e2250999a3a55d6950320dcd47f4fb9
 #EXT-X-STREAM-INF:BANDWIDTH=510000,RESOLUTION=640x360,NAME="360p"
-https://streaming.ecotv.co.mz/hls/360p/index.m3u8?s=4e3b5be2c0a3318482b010664b0132f8
+https://streaming.ecotv.co.mz/hls/360p/index.m3u8?s=3e2250999a3a55d6950320dcd47f4fb9
